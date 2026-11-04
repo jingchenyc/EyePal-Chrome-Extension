@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thank you · EyePal</title><style>body{margin:0;background:#fafbf7;color:#213e34;font:16px/1.7 system-ui}main{max-width:460px;margin:15vh auto;padding:32px}img{border-radius:16px}h1{font-size:28px}p{color:#65776d}a{color:#305a45}a[aria-disabled]{opacity:.6}small{display:block;margin-top:36px}</style><main><img src="../icons/icon128.png" width="64" height="64" alt="EyePal"><h1>Thank you for supporting EyePal.</h1><p>Have an idea? Share your feedback.</p><a id="feedback" aria-disabled="true">Feedback · Coming soon</a><small>謝謝你支持 EyePal。有想法嗎？歡迎留下建議。</small></main><script>
+// Set your own public HTTPS form URL before hosting. This page does not verify payments.
+const feedbackURL='';
+try{const u=new URL(feedbackURL);if(u.protocol==='https:'&&!u.username&&!u.password){const a=document.getElementById('feedback');a.href=u.href;a.textContent='Share feedback ↗';a.removeAttribute('aria-disabled');a.rel='noopener noreferrer';a.target='_blank';}}catch{}
+</script></html>

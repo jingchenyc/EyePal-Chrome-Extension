@@ -1,0 +1,14 @@
+name: Suggestion / 功能建議
+description: Describe a problem EyePal could solve.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would this help you do? / 希望解決什麼問題？
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / 你的想法
+      description: Suggestions are reviewed, but implementation is not guaranteed.

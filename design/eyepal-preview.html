@@ -1,0 +1,2298 @@
+<!doctype html>
+<html lang="en" data-visualize-standalone>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Eyepal Review</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+</head>
+<body>
+<iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="Eyepal Review" data-srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;Eyepal Review&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --card: color-mix(in oklab, var(--foreground) 5%, var(--background));
+  --card-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(26 28 31 / 49.4%), rgb(255 255 255 / 49.8%))
+  );
+  --accent: var(
+    --color-background-info,
+    light-dark(rgb(229 242 255), rgb(13 39 63))
+  );
+  --accent-foreground: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --destructive: var(
+    --color-text-warning,
+    light-dark(rgb(226 85 7), rgb(255 133 73))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 14px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --orange: light-dark(rgb(226 85 7), rgb(251 106 34));
+  --green: light-dark(rgb(0 162 64), rgb(64 201 119));
+  --red: light-dark(rgb(224 46 42), rgb(255 103 100));
+  --purple: light-dark(rgb(146 79 247), rgb(173 123 249));
+  --yellow: light-dark(rgb(255 195 0), rgb(255 210 64));
+  --viz-series-1: var(--primary);
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans: -apple-system, system-ui, &quot;Segoe UI&quot;, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 430;
+  --font-weight-medium: 500;
+  --icon-size: 16px;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius: var(--border-radius-lg, 10px);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 1.6);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html &gt; body {
+  /* Preserve MCP aliases for older inline renderers without creating :root cycles. */
+  --color-background-primary: var(
+    --background,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --color-text-primary: var(
+    --foreground,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --color-border-secondary: var(
+    --border,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+
+  margin: 0;
+  padding: var(--visualize-paint-gutter, 0px);
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  font-size: var(--font-size-normal);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-normal);
+}
+
+.cursor-interaction {
+  cursor: var(--cursor-interaction, pointer);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: var(--cursor-interaction, pointer);
+  font-weight: var(--font-weight-medium, 500);
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.3;
+}
+
+b,
+strong,
+th {
+  font-weight: var(--font-weight-medium);
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--foreground);
+  font: inherit;
+  text-align: start;
+}
+
+.table :is(th, td) {
+  padding-block: 10px;
+  padding-inline: 0 24px;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+}
+
+.table-responsive &gt; .table :is(th, td) {
+  overflow-wrap: break-word;
+}
+
+.table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+.table :is(caption, thead th) {
+  font-weight: 600;
+}
+
+.table thead th {
+  padding-block: 8px;
+  border-bottom-color: color-mix(in srgb, var(--foreground) 16%, transparent);
+}
+
+.table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+
+.table.table-sm :is(th, td) {
+  padding-block: 6px;
+}
+
+.table.table-sm :is(th, td):not(:last-child) {
+  padding-inline-end: 16px;
+}
+
+.table :is(.text-end, [align=&quot;right&quot;]) {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(.text-center, [align=&quot;center&quot;]) {
+  text-align: center;
+}
+
+.table .text-nowrap {
+  white-space: nowrap;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: var(--corner-shape);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+#widget &gt; :not(.card, .progress) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--popover-foreground);
+  background: var(--popover);
+  box-shadow: none;
+  font-size: var(--font-size-tooltip);
+  line-height: var(--line-height-tooltip);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+  height: 1px;
+  margin-block: 6px;
+  border: 0;
+  background: var(--border);
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  margin-block: calc((var(--line-height-normal, 1.5em) - 8px) / 2);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+}
+
+.progress-bar:only-child {
+  border-radius: var(--radius-full);
+}
+
+.progress-bar {
+  height: 100%;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--viz-series-1);
+}
+
+.viz-badge {
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  color: var(--accent-foreground);
+  background: var(--accent);
+  font-weight: var(--font-weight-medium);
+}
+
+small,
+.text-small,
+.viz-badge {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+.btn,
+.nav-link {
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  min-height: 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover,
+.nav-link:not(:disabled):not([aria-disabled=&quot;true&quot;]):hover {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.btn-primary {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: padding-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: padding-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.nav-pills .nav-link {
+  min-width: 0;
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.nav-justified .nav-link {
+  flex: 1 1 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+.btn:disabled,
+.nav-link:disabled,
+.nav-link[aria-disabled=&quot;true&quot;] {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background: var(--secondary);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  padding: 0;
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  min-height: 26px;
+  margin-right: 8px;
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: 28px;
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: var(--corner-shape);
+}
+
+textarea.form-control {
+  height: auto;
+  min-height: 72px;
+  padding: 8px 10px;
+  resize: vertical;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  margin: 0;
+  padding: 0 32px 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted-foreground) 50%),
+    linear-gradient(135deg, var(--muted-foreground) 50%, transparent 50%);
+  background-position:
+    calc(100% - 14px) 50%,
+    calc(100% - 10px) 50%;
+  background-repeat: no-repeat;
+  background-size: 4px 4px;
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-select:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-check {
+  display: flex;
+  min-height: 20px;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  border-color: var(--input);
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background-color: var(--secondary);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:checked {
+  border-color: var(--primary);
+  background-color: var(--primary);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-full);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 2px solid var(--primary);
+  background:
+    radial-gradient(circle, var(--primary-foreground) 0 2.5px, transparent 3px),
+    var(--primary);
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--primary);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 28px;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: 0;
+  accent-color: var(--primary);
+  background: linear-gradient(
+      color-mix(in srgb, var(--foreground) 7%, transparent),
+      color-mix(in srgb, var(--foreground) 7%, transparent)
+    )
+    center / 100% 2px no-repeat;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-webkit-slider-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range::-moz-range-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed=&quot;true&quot;],
+  [aria-selected=&quot;true&quot;],
+  .is-selected
+) {
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+  background: var(--primary);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  .btn,
+  .nav-link,
+  .form-control,
+  .form-select {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, var(--font-size-normal));
+  }
+
+  .form-control[type=&quot;file&quot;]::file-selector-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .form-control-color[type=&quot;color&quot;] {
+    width: 44px;
+    height: 44px;
+  }
+
+  .form-control:is(
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;week&quot;]
+  ) {
+    min-width: 0;
+    max-width: 100%;
+    padding-block: 8px;
+  }
+
+  .form-check {
+    min-height: 44px;
+    padding-inline: 15px;
+  }
+
+  .form-check-input {
+    position: relative;
+  }
+
+  .form-check-input::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    content: &quot;&quot;;
+    transform: translate(-50%, -50%);
+  }
+
+  .form-check-label {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .form-range {
+    height: 44px;
+    touch-action: pan-y;
+  }
+
+  .form-range::-webkit-slider-runnable-track {
+    height: 44px;
+  }
+
+  .form-range::-moz-range-track {
+    height: 44px;
+  }
+
+  .form-range::-webkit-slider-thumb {
+    margin-top: 12px;
+  }
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+/* Model-authored chart rules can otherwise stretch icons after these styles load. */
+svg.lucide {
+  display: block;
+  width: var(--icon-size) !important;
+  height: var(--icon-size) !important;
+  flex: none;
+  margin: 0 !important;
+  stroke-width: 1.6;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;script type=&quot;application/json&quot; id=&quot;codex-visualization-widget-state&quot;&gt;__CODEX_VISUALIZATION_WIDGET_STATE__&lt;/script&gt;
+&lt;script&gt;(() =&gt; {
+  const root = document.documentElement;
+  const mediaQuery = globalThis.matchMedia(&quot;(prefers-color-scheme: dark)&quot;);
+  const apply = Reflect.apply;
+  const isArray = Array.isArray;
+  const hasOwn = Object.hasOwn;
+  const parentWindow = globalThis.parent;
+  const stringify = JSON.stringify;
+  const parse = JSON.parse;
+  const encode = TextEncoder.prototype.encode.bind(new TextEncoder());
+  const initialStateElement = document.getElementById(
+    &quot;codex-visualization-widget-state&quot;,
+  );
+  const initialGlobals = parse(initialStateElement?.textContent ?? &quot;{}&quot;);
+  initialStateElement?.remove();
+  /** @type {Record&lt;string, unknown&gt; | null} */
+  let state = initialGlobals.widgetState ?? null;
+  const statePersistence = initialGlobals.statePersistence ?? &quot;none&quot;;
+  let nextStateRequestId = 0;
+  /** @type {Map&lt;number, { resolve: () =&gt; void; reject: (error: Error) =&gt; void; timeout: ReturnType&lt;typeof globalThis.setTimeout&gt;; serializedState: string }&gt;} */
+  const pendingStateWrites = new Map();
+  const persistenceError = () =&gt;
+    Object.assign(
+      new Error(&quot;The host could not persist the widget state update&quot;),
+      {
+        code: -32000,
+        data: { code: &quot;widget_state_persistence_failed&quot;, retryable: false },
+      },
+    );
+  /**
+   * @param {object} prototype
+   * @param {string} property
+   */
+  const getPrototypeGetter = (prototype, property) =&gt; {
+    // oxlint-disable-next-line typescript/unbound-method -- invoked through captured Reflect.apply
+    const getter = Object.getOwnPropertyDescriptor(prototype, property)?.get;
+    if (getter == null) {
+      throw new Error(`Missing ${property} getter`);
+    }
+    return getter;
+  };
+  const getMessageData = getPrototypeGetter(MessageEvent.prototype, &quot;data&quot;);
+  const getMessagePorts = getPrototypeGetter(MessageEvent.prototype, &quot;ports&quot;);
+  const getMessageSource = getPrototypeGetter(MessageEvent.prototype, &quot;source&quot;);
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const addHostMessageListener = MessagePort.prototype.addEventListener;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const postHostMessage = MessagePort.prototype.postMessage;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const startHostPort = MessagePort.prototype.start;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const stopMessagePropagation = Event.prototype.stopImmediatePropagation;
+  /** @type {MessagePort | null} */
+  let hostPort = null;
+  const postToHost = (type, payload) =&gt; {
+    if (hostPort != null) {
+      apply(postHostMessage, hostPort, [{ type, ...payload }]);
+    }
+  };
+  const openExternal = ({ href }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;open-external&quot;, { href });
+    }
+  };
+  const sendFollowUpMessage = ({ context, prompt, title }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;follow-up&quot;, { context, prompt, title });
+    }
+    return Promise.resolve();
+  };
+  /**
+   * @param {Record&lt;string, unknown&gt; | ((previous: Record&lt;string, unknown&gt; | null) =&gt; Record&lt;string, unknown&gt;)} next
+   * @returns {Promise&lt;void&gt;}
+   */
+  const setWidgetState = async (next) =&gt; {
+    const nextState = typeof next === &quot;function&quot; ? next(state) : next;
+    if (
+      nextState == null ||
+      typeof nextState !== &quot;object&quot; ||
+      isArray(nextState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const inputState = stringify(
+      nextState,
+      (_key, /** @type {unknown} */ value) =&gt; {
+        if (
+          typeof value === &quot;undefined&quot; ||
+          typeof value === &quot;function&quot; ||
+          typeof value === &quot;symbol&quot; ||
+          (typeof value === &quot;number&quot; &amp;&amp; !Number.isFinite(value))
+        ) {
+          throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+        }
+        return value;
+      },
+    );
+    const parsedState = parse(inputState);
+    if (
+      parsedState == null ||
+      typeof parsedState !== &quot;object&quot; ||
+      isArray(parsedState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const storedState = {
+      modelContent: null,
+      privateContent: null,
+      ...parsedState,
+    };
+    const serializedState = stringify(storedState);
+    if (encode(serializedState).length &gt; 16 * 1024) {
+      throw new TypeError(
+        &quot;Widget state must be a JSON object of at most 16 KiB&quot;,
+      );
+    }
+    if (
+      hasOwn(storedState, &quot;imageIds&quot;) &amp;&amp;
+      (!isArray(storedState.imageIds) ||
+        storedState.imageIds.some(
+          (/** @type {unknown} */ id) =&gt; typeof id !== &quot;string&quot;,
+        ))
+    ) {
+      throw new TypeError(&quot;Widget state imageIds must be an array of strings&quot;);
+    }
+    if (storedState.imageIds?.length &gt; 0) {
+      throw Object.assign(
+        new TypeError(&quot;Visualization state does not support image attachments&quot;),
+        { code: -32602, data: { code: &quot;images_unsupported&quot; } },
+      );
+    }
+    state = storedState;
+    globalThis.openai.widgetState = state;
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: { widgetState: state } },
+      }),
+    );
+    if (statePersistence === &quot;none&quot;) {
+      throw persistenceError();
+    }
+    const id = ++nextStateRequestId;
+    return new Promise((resolve, reject) =&gt; {
+      const timeout = globalThis.setTimeout(() =&gt; {
+        pendingStateWrites.delete(id);
+        reject(persistenceError());
+      }, 30_000);
+      pendingStateWrites.set(id, { resolve, reject, timeout, serializedState });
+      postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+    });
+  };
+  const syncTheme = () =&gt; {
+    const theme = mediaQuery.matches ? &quot;dark&quot; : &quot;light&quot;;
+    root.dataset.theme = theme;
+    globalThis.openai = {
+      ...globalThis.openai,
+      openExternal,
+      sendFollowUpMessage,
+      setWidgetState,
+      theme,
+      visualizationStyleVariables: {},
+      visualizationTheme: theme,
+      widgetState: state,
+      statePersistence,
+      stateModelContext: &quot;none&quot;,
+    };
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: globalThis.openai },
+      }),
+    );
+  };
+  const sendHeight = () =&gt; {
+    postToHost(&quot;height&quot;, {
+      height: Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          document.body.getBoundingClientRect().height,
+        ),
+      ),
+    });
+  };
+
+  globalThis.addEventListener(
+    &quot;message&quot;,
+    (event) =&gt; {
+      const data = apply(getMessageData, event, []);
+      const ports = apply(getMessagePorts, event, []);
+      const source = apply(getMessageSource, event, []);
+      if (
+        hostPort != null ||
+        source !== parentWindow ||
+        typeof data !== &quot;object&quot; ||
+        data?.type !== &quot;codex-visualization-initialize&quot; ||
+        !isArray(ports) ||
+        ports.length !== 1
+      ) {
+        return;
+      }
+      apply(stopMessagePropagation, event, []);
+      const nextHostPort = ports[0];
+      try {
+        apply(addHostMessageListener, nextHostPort, [
+          &quot;message&quot;,
+          (event) =&gt; {
+            const data = apply(getMessageData, event, []);
+            if (typeof data === &quot;object&quot; &amp;&amp; data?.type === &quot;measure&quot;) {
+              sendHeight();
+            } else if (
+              typeof data === &quot;object&quot; &amp;&amp;
+              data?.type === &quot;widget-state-result&quot;
+            ) {
+              /** @type {unknown} */
+              const id = data.id;
+              if (typeof id !== &quot;number&quot;) {
+                return;
+              }
+              const pending = pendingStateWrites.get(id);
+              if (pending != null) {
+                pendingStateWrites.delete(id);
+                globalThis.clearTimeout(pending.timeout);
+                if (data.ok === true) {
+                  pending.resolve();
+                } else {
+                  pending.reject(persistenceError());
+                }
+              }
+            }
+          },
+        ]);
+        apply(startHostPort, nextHostPort, []);
+      } catch {
+        return;
+      }
+      hostPort = nextHostPort;
+      for (const [id, { serializedState }] of pendingStateWrites) {
+        postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+      }
+      sendHeight();
+    },
+    { capture: true },
+  );
+  document.currentScript?.remove();
+  mediaQuery.addEventListener(&quot;change&quot;, syncTheme);
+  globalThis.addEventListener(&quot;click&quot;, (event) =&gt; {
+    if (event.defaultPrevented) {
+      return;
+    }
+    let element = null;
+    if (event.target instanceof globalThis.Element) {
+      element = event.target;
+    } else if (event.target instanceof globalThis.Node) {
+      element = event.target.parentElement;
+    }
+    const link = element?.closest(&quot;a[href]&quot;);
+    const href = link?.getAttribute(&quot;href&quot;);
+    if (href == null) {
+      return;
+    }
+    if (href.startsWith(&quot;#&quot;)) {
+      let id;
+      try {
+        id = decodeURIComponent(href.slice(1));
+      } catch {
+        return;
+      }
+      const target = id.length === 0 ? root : document.getElementById(id);
+      if (
+        target == null ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      event.preventDefault();
+      postToHost(&quot;scroll-to&quot;, {
+        top: target.getBoundingClientRect().top + globalThis.scrollY,
+      });
+      return;
+    }
+    event.preventDefault();
+    openExternal({ href });
+  });
+  new ResizeObserver(sendHeight).observe(document.body);
+  syncTheme();
+})();
+&lt;/script&gt;
+&lt;div id=&quot;eyepal-review&quot; lang=&quot;zh-Hant&quot;&gt;
+&lt;style&gt;
+#eyepal-review{--ep-bg:light-dark(#fafbf7,#18221f);--ep-ink:light-dark(#213e34,#e3ede6);--ep-muted:light-dark(#65776d,#a7b9af);--ep-line:light-dark(#e1e8df,#34473e);--ep-soft:light-dark(#eef2e9,#25372d);--ep-accent:light-dark(#305a45,#b7d7b6);--ep-on:light-dark(#fff,#173023);--ep-sky:light-dark(#e5eee8,#253e38);--ep-hill:light-dark(#bdcfb4,#3b5745);--ep-front:light-dark(#8eaa87,#2a4436);font:14px/1.6 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,sans-serif;color:var(--ep-ink);width:100%}
+#eyepal-review *{box-sizing:border-box}#eyepal-review [hidden]{display:none!important}
+#eyepal-review .ep-window{max-width:390px;margin:8px auto;background:var(--ep-bg);border:1px solid var(--ep-line);border-radius:24px;overflow:hidden}
+#eyepal-review .ep-head{display:flex;align-items:center;justify-content:space-between;padding:23px 24px 17px;gap:12px}
+#eyepal-review .ep-brand{display:flex;align-items:center;gap:9px;font-size:21px;font-weight:600;letter-spacing:-.7px}
+#eyepal-review .ep-brand i,#eyepal-review .ep-brand svg{width:24px;height:24px}
+#eyepal-review button,#eyepal-review select,#eyepal-review input{font:inherit;color:inherit}
+#eyepal-review button{border:0;background:transparent;border-radius:12px;padding:10px 12px;display:inline-flex;gap:7px;align-items:center;justify-content:center}
+#eyepal-review button:hover{background:var(--ep-soft)}#eyepal-review button:focus-visible,#eyepal-review a:focus-visible{outline:2px solid var(--ep-accent);outline-offset:3px}
+#eyepal-review .ep-icon{border:1px solid var(--ep-line);padding:8px;font-size:12px;gap:5px}
+#eyepal-review .ep-content{padding:0 24px 22px}#eyepal-review .ep-eyebrow{font-size:11px;letter-spacing:1.7px;color:var(--ep-muted);text-transform:uppercase;margin:4px 0 10px}
+#eyepal-review h2{font-size:26px;line-height:1.4;letter-spacing:-.6px;font-weight:500;margin:7px 0}
+#eyepal-review p{margin:7px 0;color:var(--ep-muted)}#eyepal-review .ep-small{font-size:12px}
+#eyepal-review .ep-scene{height:170px;background:var(--ep-sky);border-radius:18px;position:relative;overflow:hidden;margin:20px 0}
+#eyepal-review .ep-sun{position:absolute;width:43px;height:43px;border-radius:50%;background:light-dark(#fbf4d9,#b5c0a0);left:65%;top:25px}
+#eyepal-review .ep-mountain{position:absolute;left:-15%;width:95%;height:125px;top:90px;border-radius:50% 65% 0 0;background:var(--ep-hill);transform:rotate(-8deg)}
+#eyepal-review .ep-mountain.two{left:35%;top:107px;transform:rotate(9deg);background:var(--ep-front)}
+#eyepal-review .ep-mountain.three{left:-20%;top:140px;width:100%;background:light-dark(#718e6f,#20382e)}
+#eyepal-review .ep-cloud{position:absolute;width:75px;height:12px;border-radius:50%;background:light-dark(#f9fbf5,#60766c);left:12%;top:48px;opacity:.7}
+#eyepal-review .ep-cloud.two{left:42%;top:70px;width:44px}
+#eyepal-review .ep-scene-label{position:absolute;left:17px;top:14px;font-size:10px;letter-spacing:2px;color:light-dark(#46634e,#c1d7c6)}
+#eyepal-review .ep-time-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#eyepal-review .ep-time{font-size:44px;letter-spacing:-2px;line-height:1.2;font-variant-numeric:tabular-nums;font-weight:400;margin:5px 0 15px}
+#eyepal-review .ep-pill{font-size:11px;background:var(--ep-soft);padding:5px 9px;border-radius:20px;color:var(--ep-accent);white-space:nowrap}
+#eyepal-review .ep-track{height:4px;background:var(--ep-soft);border-radius:10px;margin:0 0 22px;overflow:hidden}
+#eyepal-review .ep-fill{height:100%;width:38%;background:var(--ep-accent)}
+#eyepal-review .ep-primary{background:var(--ep-accent);color:var(--ep-on);width:100%;padding:13px 16px;font-weight:500}
+#eyepal-review .ep-primary:hover{background:var(--ep-accent);filter:brightness(.94)}
+#eyepal-review .ep-secondary{display:flex;width:100%;color:var(--ep-muted);margin:5px 0 0}
+#eyepal-review .ep-divider{height:1px;background:var(--ep-line);margin:19px 0}
+#eyepal-review .ep-linkrow{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;padding:12px 0}
+#eyepal-review .ep-linkrow span:first-child{display:flex;align-items:center;gap:9px}
+#eyepal-review .ep-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:15px 24px;border-top:1px solid var(--ep-line);font-size:11px;color:var(--ep-muted)}
+#eyepal-review .ep-foot a{display:flex;gap:6px;align-items:center;text-decoration:none;font-size:12px;color:var(--ep-ink);padding:5px 0}
+#eyepal-review .ep-themes{display:flex;gap:8px;margin:18px 0}#eyepal-review .ep-themes button{flex:1;border:1px solid var(--ep-line);font-size:12px}
+#eyepal-review .ep-themes button[aria-pressed=true]{background:var(--ep-soft);border-color:var(--ep-accent)}
+#eyepal-review .ep-break{text-align:center}#eyepal-review .ep-break .ep-scene{height:212px;margin-top:12px}
+#eyepal-review .ep-break .ep-mountain{top:120px}#eyepal-review .ep-break .ep-mountain.two{top:144px}#eyepal-review .ep-break .ep-mountain.three{top:180px}
+#eyepal-review .ep-ball{position:absolute;left:23%;top:150px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:inset -3px -3px 0 #dce6d8;z-index:3}
+#eyepal-review .ep-flight .ep-ball{animation:ep-flight 3s cubic-bezier(.2,.6,.3,1) forwards}
+@keyframes ep-flight{0%{transform:translate(0,0) scale(1)}55%{transform:translate(80px,-90px) scale(.45)}100%{transform:translate(140px,-66px) scale(.08);opacity:.3}}
+#eyepal-review .ep-arctic{--ep-sky:light-dark(#dfeef0,#203e47);--ep-hill:light-dark(#f4f9f5,#7b9c9d);--ep-front:light-dark(#c3dbdd,#446973)}
+#eyepal-review .ep-bear{position:absolute;width:75px;height:42px;background:#fdfef9;border-radius:46% 50% 35% 35%;left:41%;top:129px;z-index:4;transform-origin:50% 90%;box-shadow:inset 0 -6px 0 #e1e9e3}
+#eyepal-review .ep-bear:before{content:&#x27;&#x27;;position:absolute;width:31px;height:29px;background:#fdfef9;right:-12px;top:-6px;border-radius:48% 50% 40% 45%;box-shadow:-7px -9px 0 -6px #fdfef9}
+#eyepal-review .ep-bear:after{content:&#x27;&#x27;;position:absolute;width:5px;height:5px;background:#304a46;right:-11px;top:7px;border-radius:50%;box-shadow:-8px -5px 0 -1px #304a46}
+#eyepal-review .ep-leg{position:absolute;bottom:-10px;width:13px;height:23px;background:#f4f7f1;border-radius:0 0 5px 5px;left:8px}#eyepal-review .ep-leg.two{left:51px}
+#eyepal-review .ep-flight .ep-bear{animation:ep-retreat 3s ease-in-out forwards}@keyframes ep-retreat{to{transform:translate(35px,-12px) scale(.55)}}
+#eyepal-review .ep-resttime{font-size:45px;line-height:1.4;margin:12px 0;font-variant-numeric:tabular-nums;font-weight:400}#eyepal-review .ep-resttime small{font-size:13px;color:var(--ep-muted);letter-spacing:0}
+#eyepal-review .ep-field{padding:15px 0;border-bottom:1px solid var(--ep-line)}#eyepal-review .ep-field label{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#eyepal-review select{background:var(--ep-soft);border:1px solid var(--ep-line);padding:7px;border-radius:8px;max-width:135px}#eyepal-review input[type=checkbox]{accent-color:var(--ep-accent);width:19px;height:19px}
+#eyepal-review details{border-bottom:1px solid var(--ep-line);padding:17px 0}#eyepal-review summary{list-style:none;display:flex;justify-content:space-between;gap:8px}#eyepal-review summary::-webkit-details-marker{display:none}
+#eyepal-review input[type=range]{width:100%;accent-color:var(--ep-accent);margin:12px 0}#eyepal-review .ep-sample{padding:18px;border-radius:12px;background:var(--ep-soft);margin-top:14px}
+#eyepal-review .ep-toast{min-height:22px;text-align:center;font-size:12px;color:var(--ep-muted);margin-top:8px}
+#eyepal-review .ep-note{max-width:390px;margin:0 auto 7px;font-size:11px;color:var(--ep-muted);text-align:center}
+@media(prefers-reduced-motion:reduce){#eyepal-review .ep-flight .ep-ball,#eyepal-review .ep-flight .ep-bear{animation:none}}
+@media(max-width:360px){#eyepal-review .ep-content{padding:0 18px 20px}#eyepal-review .ep-head{padding:20px 18px 15px}#eyepal-review h2{font-size:24px}#eyepal-review .ep-foot{padding:14px 18px}}
+#eyepal-review .ep-home-scene{height:205px;margin-top:14px}
+#eyepal-review .ep-home-scene .ep-mountain{top:120px}#eyepal-review .ep-home-scene .ep-mountain.two{top:146px}#eyepal-review .ep-home-scene .ep-mountain.three{top:175px}
+#eyepal-review .ep-home-scene.ep-moving .ep-cloud{animation:ep-cloud-drift 12s ease-in-out forwards}#eyepal-review .ep-home-scene.ep-moving .ep-sun{animation:ep-sun-rise 12s ease-out forwards}
+@keyframes ep-cloud-drift{to{transform:translateX(32px)}}@keyframes ep-sun-rise{from{transform:translateY(10px)}to{transform:translateY(0)}}
+#eyepal-review .ep-home-caption{position:absolute;left:18px;bottom:17px;color:light-dark(#fff,#e7eee8);font-size:13px;z-index:5}
+#eyepal-review .ep-motion-toggle{position:absolute;right:10px;top:10px;background:var(--ep-bg);font-size:11px;padding:6px 9px;z-index:5}
+#eyepal-review .ep-steps{display:flex;justify-content:center;gap:13px;font-size:11px;color:var(--ep-muted);margin:12px 0}
+#eyepal-review .ep-steps [aria-current=step]{color:var(--ep-accent);font-weight:600}
+#eyepal-review #ep-animated{height:235px}
+#eyepal-review #ep-animated .ep-ball{left:26%;top:77%;width:18px;height:18px;transform:none}
+#eyepal-review .ep-flight .ep-ball{animation:ep-golf-arc 7s linear forwards}
+@keyframes ep-golf-arc{0%,12%{left:26%;top:77%;transform:scale(1);opacity:1}25%{left:36%;top:40%;transform:scale(.8)}40%{left:48%;top:22%;transform:scale(.56)}55%{left:59%;top:20%;transform:scale(.38)}72%{left:69%;top:32%;transform:scale(.23)}86%{left:77%;top:51%;transform:scale(.13);opacity:1}91%{left:78%;top:49%;transform:scale(.1)}100%{left:79%;top:53%;transform:scale(.08);opacity:.6}}
+#eyepal-review .ep-fairway{position:absolute;inset:55% 0 0;background:light-dark(#a6bd8c,#3f5e43);clip-path:polygon(78% 0,86% 0,70% 100%,10% 100%);z-index:2}
+#eyepal-review .ep-flag{position:absolute;left:80%;top:43%;height:25px;width:1px;background:var(--ep-ink);z-index:3}#eyepal-review .ep-flag:after{content:&#x27;&#x27;;position:absolute;border-top:4px solid #d9ad76;border-right:11px solid transparent;top:0;left:1px}
+#eyepal-review .ep-golfer{position:absolute;left:18%;top:66%;height:30px;width:9px;background:light-dark(#345443,#bbd0ba);border-radius:5px;z-index:4;transform:rotate(-10deg)}
+#eyepal-review .ep-golfer:before{content:&#x27;&#x27;;position:absolute;top:-12px;left:-1px;width:12px;height:12px;border-radius:50%;background:light-dark(#345443,#bbd0ba)}
+#eyepal-review .ep-golfer:after{content:&#x27;&#x27;;position:absolute;top:27px;left:0;width:5px;height:20px;background:light-dark(#345443,#bbd0ba);box-shadow:10px 0 0 light-dark(#345443,#bbd0ba);transform:rotate(8deg)}
+#eyepal-review .ep-club{position:absolute;left:5px;top:8px;width:32px;height:2px;background:light-dark(#345443,#bbd0ba);transform-origin:left center;transform:rotate(-95deg)}#eyepal-review .ep-club:after{content:&#x27;&#x27;;position:absolute;right:0;width:2px;height:23px;background:inherit}
+#eyepal-review .ep-flight .ep-club{animation:ep-swing 1.4s ease-in-out forwards}@keyframes ep-swing{0%{transform:rotate(-95deg)}60%{transform:rotate(45deg)}100%{transform:rotate(-160deg)}}
+#eyepal-review #ep-animated.ep-arctic{background:linear-gradient(var(--ep-sky) 0 52%,light-dark(#f5f8f6,#63828b) 53%,light-dark(#dfebea,#365960) 100%)}
+#eyepal-review .ep-arctic .ep-mountain{top:99px!important;height:34px;border-radius:0;clip-path:polygon(0 100%,25% 48%,43% 80%,60% 10%,85% 65%,100% 100%);width:70%;left:-10%;transform:none}
+#eyepal-review .ep-arctic .ep-mountain.two{left:65%;top:105px!important;width:50%;height:22px}#eyepal-review .ep-arctic .ep-mountain.three{top:190px!important;width:130%;height:1px;clip-path:none;opacity:.25}
+#eyepal-review .ep-arctic .ep-sun{width:28px;height:28px;opacity:.7}
+#eyepal-review #ep-animated .ep-bear{left:48%;top:124px;transform:scale(.47);transform-origin:left top;filter:drop-shadow(0 1px 1px #779391)}
+#eyepal-review .ep-flight .ep-bear{animation:ep-bear-walk 9s linear forwards}@keyframes ep-bear-walk{from{left:48%;transform:scale(.47)}to{left:64%;transform:scale(.36)}}
+#eyepal-review .ep-flight .ep-leg{animation:ep-bear-step 1.3s ease-in-out 7 alternate;transform-origin:top}#eyepal-review .ep-flight .ep-leg.two{animation-delay:-.65s}@keyframes ep-bear-step{from{transform:rotate(-15deg)}to{transform:rotate(15deg)}}
+#eyepal-review .ep-orbit{position:absolute;left:50%;top:50%;width:120px;height:120px;border:1px dashed var(--ep-front);border-radius:50%;transform:translate(-50%,-50%)}
+#eyepal-review .ep-gaze-dot{position:absolute;width:16px;height:16px;left:calc(50% - 8px);top:calc(50% - 8px);border-radius:50%;background:var(--ep-accent);box-shadow:0 0 0 9px color-mix(in srgb,var(--ep-accent) 10%,transparent);transform:translateY(-60px)}
+#eyepal-review .ep-flight .ep-gaze-dot{animation:ep-gaze-circle 12s linear forwards}@keyframes ep-gaze-circle{from{transform:rotate(0) translateY(-60px) rotate(0)}to{transform:rotate(360deg) translateY(-60px) rotate(-360deg)}}
+#eyepal-review .ep-gaze .ep-sun,#eyepal-review .ep-gaze .ep-cloud,#eyepal-review .ep-gaze .ep-mountain{display:none}
+#eyepal-review .ep-imagine-choice{display:flex;gap:8px;align-items:center;justify-content:center;font-size:12px;margin:12px 0}
+#eyepal-review .ep-scene.ep-settled&gt;*{animation-play-state:paused!important}
+#eyepal-review button:disabled{opacity:.55}
+@media(prefers-reduced-motion:reduce){#eyepal-review *,#eyepal-review *:before,#eyepal-review *:after{animation:none!important;transition:none!important}}
+#eyepal-review .ep-window{max-width:340px;border-radius:18px}
+#eyepal-review .ep-head{padding:14px 18px 10px}#eyepal-review .ep-brand{font-size:19px}
+#eyepal-review .ep-content{padding:0 18px 12px}#eyepal-review h2{font-size:21px;margin:8px 0}
+#eyepal-review .ep-home-scene{height:78px;margin:0 0 14px;border-radius:12px}
+#eyepal-review .ep-home-scene .ep-sun{width:25px;height:25px;top:12px;left:78%}
+#eyepal-review .ep-home-scene .ep-cloud{top:19px;width:45px;left:50%}
+#eyepal-review .ep-home-scene .ep-mountain{top:40px;height:70px}#eyepal-review .ep-home-scene .ep-mountain.two{top:55px}#eyepal-review .ep-home-scene .ep-mountain.three{top:68px}
+#eyepal-review .ep-home-caption{left:13px;bottom:12px;font-size:14px;color:var(--ep-ink)}
+#eyepal-review .ep-time{font-size:38px;margin:4px 0 10px}#eyepal-review .ep-track{margin-bottom:14px}
+#eyepal-review .ep-primary{padding:10px 13px}#eyepal-review .ep-divider{margin:9px 0}
+#eyepal-review .ep-linkrow{padding:7px 0}#eyepal-review .ep-foot{padding:10px 18px;font-size:10px;gap:6px}
+#eyepal-review .ep-themes{margin:12px 0;gap:5px}#eyepal-review .ep-themes button{padding:8px 6px}
+#eyepal-review #ep-animated{height:200px;margin:12px 0;border-radius:14px}
+#eyepal-review .ep-animation-caption{position:absolute;bottom:12px;left:10px;right:10px;font-size:11px;text-align:center;color:var(--ep-ink);z-index:8;background:var(--ep-bg);padding:5px 7px;border-radius:8px}
+#eyepal-review .ep-resttime{font-size:25px;line-height:1.2;margin:12px 0}#eyepal-review .ep-resttime small{font-size:12px}
+#eyepal-review .ep-toast:empty{display:none}
+#eyepal-review .ep-blink .ep-sun,#eyepal-review .ep-blink .ep-cloud,#eyepal-review .ep-blink .ep-mountain{display:none}
+#eyepal-review .ep-eyes{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:28px;padding-bottom:25px}
+#eyepal-review .ep-eye{width:64px;height:34px;background:light-dark(#fffdf7,#d7e6d8);border:2px solid var(--ep-accent);border-radius:65% 65% 55% 55%;overflow:hidden;display:flex;align-items:center;justify-content:center;transform-origin:center}
+#eyepal-review .ep-pupil{width:22px;height:22px;border-radius:50%;background:var(--ep-accent);box-shadow:inset 5px 0 0 light-dark(#739884,#658574)}
+#eyepal-review .ep-flight .ep-eye{animation:ep-complete-blink 2s ease-in-out 3}
+@keyframes ep-complete-blink{0%,15%,100%{transform:scaleY(1)}38%,62%{transform:scaleY(.045)}85%{transform:scaleY(1)}}
+#eyepal-review .ep-scene.ep-settled *{animation-play-state:paused!important}
+#eyepal-review .ep-home-scene *{animation:none!important}
+#eyepal-review [data-page=home]{padding-top:14px}
+#eyepal-review [data-page=home] .ep-time{font-size:52px;font-weight:400;letter-spacing:-2.5px;margin:12px 0 4px}
+#eyepal-review .ep-timer-context{margin:0 0 19px;font-size:12px;color:var(--ep-muted)}
+#eyepal-review .ep-actions{display:flex;gap:9px;margin:17px 0}
+#eyepal-review .ep-actions button{flex:1;border:1px solid var(--ep-line);border-radius:10px;font-size:13px;padding:9px 7px}
+#eyepal-review .ep-actions #ep-pause{background:var(--ep-soft)}
+#eyepal-review .ep-quiet-note{display:flex;align-items:center;gap:7px;margin:10px 0 4px;font-size:11px;color:var(--ep-muted)}
+#eyepal-review .ep-always-on{padding:12px 0;font-size:12px;color:var(--ep-muted);border-bottom:1px solid var(--ep-line)}
+#eyepal-review .ep-timer-art{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#eyepal-review .ep-buddy{flex:0 0 58px;width:58px;height:58px;background:var(--ep-soft);border-radius:21px 21px 25px 25px;position:relative;transform:rotate(-7deg);margin:10px 5px 0 0}
+#eyepal-review .ep-buddy:after{content:&#x27;&#x27;;position:absolute;left:25px;top:35px;width:9px;height:4px;border-bottom:2px solid var(--ep-accent);border-radius:50%}
+#eyepal-review .ep-buddy-eyes{position:absolute;left:16px;top:23px;display:flex;gap:12px}
+#eyepal-review .ep-buddy-eye{height:8px;width:5px;background:var(--ep-accent);border-radius:5px;transform-origin:center}
+#eyepal-review .ep-buddy-wave .ep-buddy-eye{animation:ep-buddy-blink 1.8s ease-in-out 1}
+@keyframes ep-buddy-blink{0%,35%,65%,100%{transform:scaleY(1)}47%,53%{transform:scaleY(.12)}}
+#eyepal-review .ep-mini-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0}
+#eyepal-review .ep-mini-heading h2{margin:0;font-size:18px}
+#eyepal-review .ep-close{padding:5px 8px;font-size:12px;color:var(--ep-muted)}
+#eyepal-review .ep-quiet-details{padding:10px 0 14px}#eyepal-review .ep-quiet-details summary{font-size:12px;color:var(--ep-muted)}
+#eyepal-review .ep-quiet-details label{display:flex;justify-content:space-between;align-items:center;padding:8px 0;font-size:12px}
+#eyepal-review fieldset{margin:8px 0 0;padding:0;border:0;min-width:0}#eyepal-review fieldset:disabled{opacity:.45}
+#eyepal-review .ep-setting-sub{font-size:11px;color:var(--ep-muted);margin:5px 0 0}
+#eyepal-review .ep-break .ep-eyes{padding-bottom:0}
+#eyepal-review .ep-break #ep-start{width:auto;display:inline-flex;padding:8px 18px;background:var(--ep-soft);color:var(--ep-ink);margin:8px 0 4px;font-size:12px}
+#eyepal-review .ep-break #ep-guidance{margin:12px 0 5px;font-size:13px}
+#eyepal-review .ep-resttime{font-size:20px;margin:7px 0}
+#eyepal-review .ep-reminder{padding-top:15px!important}#eyepal-review .ep-reminder h2{font-size:20px}#eyepal-review .ep-reminder .ep-buddy{margin:8px 0 18px}
+
+#eyepal-review .ep-tree{position:relative;width:70px;height:80px;flex:0 0 70px;margin-right:4px;background:radial-gradient(ellipse at 50% 90%,var(--ep-soft) 0 35%,transparent 36%)}
+#eyepal-review .ep-trunk{position:absolute;width:4px;height:52px;left:33px;bottom:8px;background:var(--ep-accent);border-radius:4px}
+#eyepal-review .ep-leaf{position:absolute;width:23px;height:13px;background:var(--ep-front);border-radius:2px 16px 2px 16px;left:12px;bottom:calc(18px + var(--row)*9px);transform:rotate(22deg);transform-origin:right bottom}
+#eyepal-review .ep-leaf:nth-child(even){left:35px;transform:rotate(-22deg);border-radius:16px 2px 16px 2px;transform-origin:left bottom}
+#eyepal-review .ep-leaf.ep-new{animation:ep-leaf-grow 1.4s ease-out both}
+@keyframes ep-leaf-grow{from{scale:0}to{scale:1}}
+#eyepal-review #ep-tree-caption{margin:3px 0 10px;font-size:11px}
+#eyepal-review [data-page=settings]{padding-top:12px}
+#eyepal-review .ep-setting-body{margin-top:12px;padding:12px;background:var(--ep-soft);border-radius:10px}
+#eyepal-review .ep-setting-body label{padding:5px 0;font-size:12px}
+#eyepal-review .ep-preview-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#eyepal-review input[role=switch]{appearance:none;flex:0 0 36px;width:36px;height:22px;background:var(--ep-line);border-radius:12px;position:relative;margin:0}
+#eyepal-review input[role=switch]:after{content:&#x27;&#x27;;position:absolute;width:16px;height:16px;left:3px;top:3px;border-radius:50%;background:var(--ep-bg)}
+#eyepal-review input[role=switch]:checked{background:var(--ep-accent)}
+#eyepal-review input[role=switch]:checked:after{left:17px;background:var(--ep-on)}
+#eyepal-review .ep-camera{position:absolute;inset:0;transform-origin:54% 64%}
+#eyepal-review .ep-arctic .ep-camera{background:linear-gradient(var(--ep-sky) 0 52%,light-dark(#f5f8f6,#63828b) 53%,light-dark(#dfebea,#365960) 100%)}
+#eyepal-review #ep-animated.ep-arctic .ep-bear{left:51%;top:124px;transform:scale(.24);animation:none}
+#eyepal-review .ep-arctic .ep-leg{animation:none}
+#eyepal-review .ep-flight.ep-arctic .ep-camera{animation:ep-camera-in 8s cubic-bezier(.25,.1,.25,1) forwards}
+@keyframes ep-camera-in{from{transform:scale(1)}to{transform:scale(2.6)}}
+#eyepal-review #ep-preview-slot #ep-animated{height:170px;margin-bottom:0}
+
+#eyepal-review .ep-trunk{height:var(--trunk-height,16px);transition:height 1.4s ease-out}
+#eyepal-review .ep-leaf{animation:ep-leaf-breeze 9s ease-in-out infinite;animation-delay:calc(var(--row)*-.7s)}
+#eyepal-review .ep-leaf.ep-new{animation:ep-leaf-grow 1.4s ease-out both,ep-leaf-breeze 9s 1.4s ease-in-out infinite}
+@keyframes ep-leaf-breeze{0%,35%,70%,100%{rotate:0deg}48%{rotate:3deg}58%{rotate:-2deg}}
+#eyepal-review .ep-eye{width:78px;height:43px;border:0;border-radius:23px;background:light-dark(#fffdf8,#e5eee6);position:relative;overflow:hidden}
+#eyepal-review .ep-pupil{width:31px;height:49px;background:light-dark(#243e35,#28483b);box-shadow:none}
+#eyepal-review .ep-flight .ep-eye{animation:ep-lids 6s linear forwards}
+#eyepal-review .ep-flight .ep-pupil{animation:ep-look 6s ease-in-out forwards}
+@keyframes ep-look{0%,10%,52%,100%{translate:0}22%,27%{translate:-10px}38%,43%{translate:10px}}
+@keyframes ep-lids{0%,55%,65%,78%,88%,100%{clip-path:inset(0 round 23px)}60%,83%{clip-path:inset(49% 0 round 23px)}}
+#eyepal-review .ep-select{position:relative;min-width:110px;max-width:180px}
+#eyepal-review .ep-select-trigger{width:100%;justify-content:space-between;border:1px solid var(--ep-line);border-radius:9px;background:var(--ep-bg);padding:7px 10px;font-size:12px;text-align:left}
+#eyepal-review .ep-select-menu{position:absolute;right:0;top:calc(100% + 5px);min-width:100%;width:max-content;max-width:220px;padding:5px;background:var(--ep-bg);border:1px solid var(--ep-line);border-radius:11px;box-shadow:0 8px 24px #0002;z-index:30}
+#eyepal-review .ep-select-menu.ep-up{top:auto;bottom:calc(100% + 5px)}
+#eyepal-review .ep-select-menu button{display:flex;width:100%;justify-content:space-between;gap:16px;font-size:12px;padding:9px 10px;white-space:nowrap}
+#eyepal-review .ep-select-menu button[aria-selected=true]{background:var(--ep-soft)}
+#eyepal-review .ep-window{overflow:visible}
+#eyepal-review #ep-preview{font-size:12px;padding:7px 4px;white-space:nowrap;color:var(--ep-accent)}
+#eyepal-review .ep-preview-row{flex-wrap:wrap}
+#eyepal-review .ep-field&gt;label{flex-wrap:wrap}
+
+#eyepal-review .ep-window.ep-browser-mode{max-width:620px;overflow:hidden}
+#eyepal-review .ep-browser{position:relative;min-height:430px;background:var(--ep-bg)}
+#eyepal-review .ep-browser-bar{display:flex;align-items:center;gap:10px;padding:10px;border-bottom:1px solid var(--ep-line);background:var(--ep-soft)}
+#eyepal-review .ep-address{flex:1;border-radius:16px;background:var(--ep-bg);padding:5px 14px;font-size:12px;color:var(--ep-muted)}
+#eyepal-review #ep-toolbar-icon{position:relative;width:36px;height:36px;padding:6px}
+#eyepal-review #ep-badge{position:absolute;right:-3px;bottom:-2px;background:var(--ep-accent);color:var(--ep-on);font-size:11px;line-height:16px;min-width:20px;border-radius:4px;font-variant-numeric:tabular-nums}
+#eyepal-review .ep-web-content{padding:30px 26px;opacity:.65}
+#eyepal-review .ep-web-line{height:9px;width:85%;background:var(--ep-line);border-radius:4px;margin-bottom:12px}
+#eyepal-review .ep-web-title{height:16px;width:42%;margin-bottom:24px}
+#eyepal-review .ep-web-art{height:115px;margin:20px 0;background:linear-gradient(140deg,var(--ep-sky),var(--ep-hill));border-radius:12px}
+#eyepal-review .ep-float{position:absolute;left:16px;bottom:16px;width:min(282px,calc(100% - 32px));padding:17px;border:1px solid color-mix(in srgb,var(--ep-line) 85%,transparent);border-radius:16px;background:var(--ep-bg);box-shadow:0 8px 30px #0002;text-align:left}
+@supports(backdrop-filter:blur(12px)){#eyepal-review .ep-float{background:color-mix(in srgb,var(--ep-bg) 88%,transparent);backdrop-filter:blur(12px)}}
+#eyepal-review .ep-float.ep-right{left:auto;right:16px}
+#eyepal-review #ep-dismiss{position:absolute;right:5px;top:5px;width:32px;height:32px;padding:0;font-size:20px;z-index:5;color:var(--ep-muted)}
+#eyepal-review #ep-guidance{margin:0 22px 10px 0;font-size:14px;color:var(--ep-ink)}
+#eyepal-review .ep-float-bottom{display:flex;justify-content:space-between;gap:10px;color:var(--ep-muted);font-size:12px;align-items:center}
+#eyepal-review .ep-float .ep-resttime{font-size:15px;margin:0;color:var(--ep-ink)}
+#eyepal-review .ep-float .ep-resttime small{font-size:12px}
+#eyepal-review .ep-float #ep-animated{height:175px;margin:18px 0 10px}
+#eyepal-review .ep-float #ep-start{position:absolute;right:25px;bottom:52px;background:color-mix(in srgb,var(--ep-bg) 82%,transparent);backdrop-filter:blur(6px);padding:6px 9px;font-size:11px;gap:5px;border-radius:8px}
+#eyepal-review #ep-start svg{width:13px;height:13px}
+#eyepal-review .ep-select-trigger&gt;span:first-child{flex:1}#eyepal-review .ep-select-trigger&gt;span:last-child{flex:0 0 auto;color:var(--ep-muted)}
+#eyepal-review .ep-select{min-width:92px;max-width:178px}
+
+#eyepal-review .ep-tree{width:80px;flex-basis:80px;height:82px}
+#eyepal-review .ep-trunk{left:39px;bottom:9px;width:3px;height:var(--trunk-height,15px);background:light-dark(#71856a,#9aaa88)}
+#eyepal-review .ep-branch{position:absolute;left:40px;bottom:var(--base);height:1.5px;width:var(--length);background:light-dark(#71856a,#9aaa88);transform-origin:left center;transform:rotate(var(--angle));border-radius:3px}
+#eyepal-review .ep-leaf,#eyepal-review .ep-leaf:nth-child(even){left:var(--x);bottom:var(--y);width:var(--w);height:var(--h);border-radius:70% 70% 65% 8%;transform:rotate(var(--tilt));transform-origin:15% 85%;background:var(--leaf-color);animation-delay:var(--delay)}
+#eyepal-review .ep-leaf.ep-new{animation:ep-bud-open 1.8s cubic-bezier(.2,.7,.3,1) both,ep-leaf-breeze 9s 1.8s ease-in-out infinite}
+#eyepal-review .ep-branch.ep-new{animation:ep-branch-grow 1.6s ease-out both}
+@keyframes ep-bud-open{0%{scale:.1 .25;filter:brightness(1.15)}35%{scale:.35 .6}100%{scale:1;filter:brightness(1)}}
+@keyframes ep-branch-grow{from{scale:0 1}to{scale:1}}
+#eyepal-review #ep-scene-slot{position:relative;display:flow-root}
+#eyepal-review .ep-float #ep-start{right:14px;bottom:14px;z-index:10;margin:0;border-radius:18px;background:color-mix(in srgb,var(--ep-bg) 60%,transparent);backdrop-filter:blur(8px);padding:8px 10px;color:var(--ep-ink);min-height:34px}
+#eyepal-review .ep-float #ep-animated{margin:18px 0 0}
+#eyepal-review .ep-float #ep-guidance{margin-top:10px}
+&lt;/style&gt;
+&lt;div class=&quot;ep-note&quot;&gt;DESIGN PREVIEW · 互動設計稿／示意資料&lt;/div&gt;
+&lt;div class=&quot;ep-window&quot; aria-label=&quot;EyePal 設計預覽&quot;&gt;
+  &lt;header class=&quot;ep-head&quot; id=&quot;ep-main-head&quot;&gt;&lt;div class=&quot;ep-brand&quot;&gt;&lt;i data-lucide=&quot;sprout&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;EyePal&lt;/div&gt;&lt;button class=&quot;ep-icon cursor-interaction&quot; data-go=&quot;settings&quot; aria-label=&quot;開啟設定&quot;&gt;&lt;i data-lucide=&quot;settings-2&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;設定&lt;/button&gt;&lt;/header&gt;
+  &lt;section class=&quot;ep-content&quot; data-page=&quot;home&quot;&gt;
+    &lt;div class=&quot;ep-time-row&quot;&gt;&lt;span class=&quot;ep-small&quot; id=&quot;ep-nextlabel&quot;&gt;距離下一次休息&lt;/span&gt;&lt;span class=&quot;ep-pill&quot; id=&quot;ep-status&quot;&gt;● 提醒開啟&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-timer-art&quot;&gt;&lt;div class=&quot;ep-time&quot; id=&quot;ep-next&quot;&gt;12:48&lt;/div&gt;&lt;div class=&quot;ep-tree&quot; role=&quot;img&quot; aria-label=&quot;今日的小樹&quot;&gt;&lt;div class=&quot;ep-trunk&quot;&gt;&lt;/div&gt;&lt;div id=&quot;ep-branches&quot;&gt;&lt;/div&gt;&lt;div id=&quot;ep-leaves&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;p class=&quot;ep-timer-context&quot;&gt;每 &lt;span id=&quot;ep-every&quot;&gt;20&lt;/span&gt; 分鐘提醒 · 遠眺 &lt;span id=&quot;ep-length&quot;&gt;20&lt;/span&gt; 秒&lt;/p&gt;
+    &lt;div class=&quot;ep-track&quot;&gt;&lt;div class=&quot;ep-fill&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-actions&quot;&gt;&lt;button class=&quot;cursor-interaction&quot; id=&quot;ep-pause&quot;&gt;暫停提醒&lt;/button&gt;&lt;button class=&quot;cursor-interaction&quot; data-go=&quot;break&quot; data-start-now&gt;提前休息&lt;/button&gt;&lt;/div&gt;
+    &lt;p class=&quot;ep-small&quot; id=&quot;ep-tree-caption&quot;&gt;&lt;/p&gt;
+    &lt;p class=&quot;ep-quiet-note&quot; id=&quot;ep-quiet-reason&quot; hidden&gt;&lt;/p&gt;
+  &lt;/section&gt;
+  &lt;section class=&quot;ep-browser&quot; data-page=&quot;break&quot; hidden&gt;
+    &lt;div class=&quot;ep-browser-bar&quot;&gt;&lt;button id=&quot;ep-demo-back&quot; class=&quot;cursor-interaction&quot; aria-label=&quot;返回首頁&quot;&gt;←&lt;/button&gt;&lt;span class=&quot;ep-address&quot;&gt;example.com&lt;/span&gt;&lt;button id=&quot;ep-toolbar-icon&quot; class=&quot;cursor-interaction&quot; aria-label=&quot;開啟 EyePal&quot;&gt;&lt;i data-lucide=&quot;sprout&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span id=&quot;ep-badge&quot; hidden&gt;&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-web-content&quot; aria-hidden=&quot;true&quot;&gt;&lt;div class=&quot;ep-web-line ep-web-title&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-web-line&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-web-line&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-web-art&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-web-line&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-web-line&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-float&quot; id=&quot;ep-float&quot;&gt;&lt;button id=&quot;ep-dismiss&quot; class=&quot;cursor-interaction&quot; aria-label=&quot;關閉提醒&quot; data-tooltip=&quot;關閉提醒&quot;&gt;×&lt;/button&gt;&lt;div id=&quot;ep-scene-slot&quot;&gt;
+    &lt;div class=&quot;ep-scene&quot; id=&quot;ep-animated&quot; role=&quot;img&quot; aria-label=&quot;輕柔完整眨眼的示範&quot;&gt;&lt;div class=&quot;ep-camera&quot;&gt;&lt;div class=&quot;ep-sun&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-cloud&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-mountain&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-mountain two&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-mountain three&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-fairway&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-flag&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-golfer&quot;&gt;&lt;div class=&quot;ep-club&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ep-ball&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-bear&quot; hidden&gt;&lt;div class=&quot;ep-leg&quot;&gt;&lt;/div&gt;&lt;div class=&quot;ep-leg two&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ep-eyes&quot;&gt;&lt;div class=&quot;ep-eye&quot;&gt;&lt;div class=&quot;ep-pupil&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;ep-eye&quot;&gt;&lt;div class=&quot;ep-pupil&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;button id=&quot;ep-start&quot; class=&quot;cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;skip-forward&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span id=&quot;ep-skip-label&quot;&gt;略過動畫&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;&lt;p id=&quot;ep-guidance&quot;&gt;看向遠處，休息一下。&lt;/p&gt;&lt;div class=&quot;ep-float-bottom&quot;&gt;&lt;span id=&quot;ep-distance&quot;&gt;約 6 公尺外&lt;/span&gt;&lt;span class=&quot;ep-resttime&quot;&gt;&lt;span id=&quot;ep-seconds&quot;&gt;20&lt;/span&gt; &lt;small&gt;秒&lt;/small&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;/section&gt;
+  &lt;section class=&quot;ep-content&quot; data-page=&quot;settings&quot; hidden&gt;
+    &lt;div class=&quot;ep-mini-heading&quot;&gt;&lt;button class=&quot;cursor-interaction&quot; data-go=&quot;home&quot;&gt;← 返回&lt;/button&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-field&quot;&gt;&lt;label for=&quot;ep-mode&quot;&gt;提醒方式&lt;select id=&quot;ep-mode&quot;&gt;&lt;option value=&quot;float&quot;&gt;網頁浮窗&lt;/option&gt;&lt;option value=&quot;badge&quot;&gt;僅圖示倒數&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;&lt;p class=&quot;ep-setting-sub&quot; id=&quot;ep-mode-note&quot;&gt;在網頁角落顯示提醒。&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-field&quot; id=&quot;ep-position-field&quot;&gt;&lt;label for=&quot;ep-position&quot;&gt;浮窗位置&lt;select id=&quot;ep-position&quot;&gt;&lt;option value=&quot;left&quot;&gt;左下角&lt;/option&gt;&lt;option value=&quot;right&quot;&gt;右下角&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-field&quot;&gt;&lt;label for=&quot;ep-work&quot;&gt;提醒間隔&lt;select id=&quot;ep-work&quot;&gt;&lt;option value=&quot;20&quot;&gt;20 分鐘&lt;/option&gt;&lt;option value=&quot;30&quot;&gt;30 分鐘&lt;/option&gt;&lt;option value=&quot;45&quot;&gt;45 分鐘&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-field&quot;&gt;&lt;label for=&quot;ep-duration&quot;&gt;休息長度&lt;select id=&quot;ep-duration&quot;&gt;&lt;option value=&quot;20&quot;&gt;20 秒&lt;/option&gt;&lt;option value=&quot;30&quot;&gt;30 秒&lt;/option&gt;&lt;option value=&quot;60&quot;&gt;60 秒&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-field ep-setting-group&quot; id=&quot;ep-animation-group&quot;&gt;&lt;label for=&quot;ep-animation-on&quot;&gt;&lt;span&gt;休息動畫&lt;/span&gt;&lt;input id=&quot;ep-animation-on&quot; type=&quot;checkbox&quot; role=&quot;switch&quot; checked&gt;&lt;/label&gt;&lt;p class=&quot;ep-setting-sub&quot;&gt;開始休息前，播放一小段動畫。&lt;/p&gt;&lt;div id=&quot;ep-animation-controls&quot; class=&quot;ep-setting-body&quot;&gt;&lt;div class=&quot;ep-preview-row&quot;&gt;&lt;select id=&quot;ep-animation&quot; aria-label=&quot;動畫種類&quot;&gt;&lt;option value=&quot;blink&quot;&gt;輕柔眨眼&lt;/option&gt;&lt;option value=&quot;golf&quot;&gt;綠野飛行&lt;/option&gt;&lt;option value=&quot;arctic&quot;&gt;北極漫遊&lt;/option&gt;&lt;/select&gt;&lt;button id=&quot;ep-preview&quot; class=&quot;cursor-interaction&quot;&gt;▷ 預覽&lt;/button&gt;&lt;/div&gt;&lt;div id=&quot;ep-preview-slot&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-field ep-setting-group&quot;&gt;&lt;label for=&quot;ep-quiet&quot;&gt;&lt;span&gt;智慧勿擾&lt;/span&gt;&lt;input id=&quot;ep-quiet&quot; type=&quot;checkbox&quot; role=&quot;switch&quot; checked&gt;&lt;/label&gt;&lt;p class=&quot;ep-setting-sub&quot;&gt;不方便休息時，延後提醒。&lt;/p&gt;&lt;fieldset id=&quot;ep-quiet-options&quot; class=&quot;ep-setting-body&quot; aria-label=&quot;智慧勿擾適用情境&quot;&gt;&lt;label&gt;Chrome 全螢幕時&lt;input id=&quot;ep-quiet-fullscreen&quot; type=&quot;checkbox&quot; checked&gt;&lt;/label&gt;&lt;label&gt;切換到其他 App 時&lt;input id=&quot;ep-quiet-background&quot; type=&quot;checkbox&quot; checked&gt;&lt;/label&gt;&lt;label&gt;瀏覽會議網站時&lt;input id=&quot;ep-quiet-meeting&quot; type=&quot;checkbox&quot; checked&gt;&lt;/label&gt;&lt;p class=&quot;ep-setting-sub&quot;&gt;依網址判斷，非通話偵測。&lt;/p&gt;&lt;/fieldset&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-field&quot;&gt;&lt;label for=&quot;ep-sound&quot;&gt;休息結束提示音&lt;input id=&quot;ep-sound&quot; type=&quot;checkbox&quot; role=&quot;switch&quot;&gt;&lt;/label&gt;&lt;p class=&quot;ep-small&quot;&gt;開啟後，可以放心把視線移開。&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-field ep-setting-group&quot;&gt;&lt;label for=&quot;ep-filteron&quot;&gt;&lt;span&gt;畫面舒適度&lt;/span&gt;&lt;input id=&quot;ep-filteron&quot; type=&quot;checkbox&quot; role=&quot;switch&quot;&gt;&lt;/label&gt;&lt;p class=&quot;ep-setting-sub&quot;&gt;依喜好調整網頁色調與亮度。&lt;/p&gt;&lt;div id=&quot;ep-filtercontrols&quot; class=&quot;ep-setting-body&quot; hidden&gt;&lt;label for=&quot;ep-warm&quot;&gt;暖色程度 &lt;output id=&quot;ep-warmvalue&quot;&gt;20%&lt;/output&gt;&lt;/label&gt;&lt;input id=&quot;ep-warm&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;60&quot; value=&quot;20&quot;&gt;&lt;label for=&quot;ep-dim&quot;&gt;降低亮度 &lt;output id=&quot;ep-dimvalue&quot;&gt;10%&lt;/output&gt;&lt;/label&gt;&lt;input id=&quot;ep-dim&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;30&quot; value=&quot;10&quot;&gt;&lt;div class=&quot;ep-sample&quot; id=&quot;ep-sample&quot;&gt;畫面效果預覽&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;ep-field&quot;&gt;&lt;label for=&quot;ep-language&quot;&gt;語言&lt;select id=&quot;ep-language&quot;&gt;&lt;option value=&quot;auto&quot;&gt;跟隨瀏覽器&lt;/option&gt;&lt;option value=&quot;zh&quot;&gt;繁體中文&lt;/option&gt;&lt;option value=&quot;en&quot;&gt;English&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;&lt;/div&gt;
+  &lt;/section&gt;
+  &lt;section class=&quot;ep-content ep-reminder&quot; data-page=&quot;reminder&quot; hidden&gt;&lt;div class=&quot;ep-buddy&quot; aria-hidden=&quot;true&quot;&gt;&lt;div class=&quot;ep-buddy-eyes&quot;&gt;&lt;span class=&quot;ep-buddy-eye&quot;&gt;&lt;/span&gt;&lt;span class=&quot;ep-buddy-eye&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;h2&gt;休息時間到了&lt;/h2&gt;&lt;p&gt;看遠處，給眼睛一點空白。&lt;/p&gt;&lt;div class=&quot;ep-actions&quot;&gt;&lt;button class=&quot;cursor-interaction&quot; data-go=&quot;break&quot; data-start-now&gt;開始&lt;/button&gt;&lt;button class=&quot;cursor-interaction&quot; id=&quot;ep-snooze&quot;&gt;5 分鐘後&lt;/button&gt;&lt;/div&gt;&lt;button class=&quot;ep-secondary cursor-interaction&quot; data-go=&quot;home&quot;&gt;關閉&lt;/button&gt;&lt;/section&gt;
+  &lt;footer class=&quot;ep-foot&quot;&gt;&lt;span&gt;EyePal&lt;/span&gt;&lt;span aria-label=&quot;支持 EyePal，尚未開放收款&quot;&gt;♡ 支持 EyePal · 準備中&lt;/span&gt;&lt;/footer&gt;
+&lt;/div&gt;
+&lt;script&gt;
+// Authoring source; embedded in eyepal-review.html for previews.
+(()=&gt;{
+const root=document.getElementById(&#x27;eyepal-review&#x27;),$=s=&gt;root.querySelector(s);
+const reduced=matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;);
+function today(){const d=new Date();return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;}
+const defaults={page:&#x27;home&#x27;,theme:&#x27;blink&#x27;,running:true,work:20,duration:20,quiet:true,quietFullscreen:true,quietBackground:true,quietMeeting:true,sound:false,filter:false,warm:20,dim:10,snoozed:false,animationOn:false,treeDay:today(),completed:0,language:&#x27;auto&#x27;,mode:&#x27;float&#x27;,position:&#x27;left&#x27;};
+const themes={blink:{name:&#x27;輕柔眨眼&#x27;,title:&#x27;眨眨眼&#x27;,hint:&#x27;輕輕閉合，再自然張開，不用擠眼。&#x27;,seconds:6},golf:{name:&#x27;綠野飛行&#x27;,title:&#x27;飛向遠方&#x27;,hint:&#x27;白球由近至遠飛過天空。&#x27;,seconds:7},arctic:{name:&#x27;北極漫遊&#x27;,title:&#x27;一點安靜&#x27;,hint:&#x27;鏡頭緩慢拉近冰原上的北極熊。&#x27;,seconds:8}};
+let state={...defaults},timer=null,deadline=0,phase=&#x27;ready&#x27;,audio=null,generation=0,previewTimer=null,pendingLeaf=false;
+const scene=$(&#x27;#ep-animated&#x27;),breakPanel=$(&#x27;[data-page=break]&#x27;);
+function resetDay(){if(state.treeDay!==today()){state.treeDay=today();state.completed=0;pendingLeaf=false;}}
+function endPreview(){clearTimeout(previewTimer);previewTimer=null;scene.classList.remove(&#x27;ep-flight&#x27;,&#x27;ep-settled&#x27;);$(&#x27;#ep-scene-slot&#x27;).append(scene);$(&#x27;#ep-preview&#x27;).textContent=&#x27;▷ 預覽&#x27;;localize();}
+
+const appearance={palette:&#x27;forest&#x27;,corners:18,context:&#x27;normal&#x27;};
+function restore(snapshot){const s=snapshot?.modelContent;if(!s||typeof s!==&#x27;object&#x27;)return;for(const k of Object.keys(defaults))if(k in s)state[k]=s[k];if(![&#x27;home&#x27;,&#x27;break&#x27;,&#x27;settings&#x27;,&#x27;reminder&#x27;].includes(state.page))state.page=&#x27;home&#x27;;if(!themes[state.theme])state.theme=&#x27;blink&#x27;;if(![20,30,45].includes(state.work))state.work=20;if(![20,30,60].includes(state.duration))state.duration=20;}
+restore(window.openai?.widgetState);
+const sessionId=crypto.randomUUID();let revision=0;
+function save(){window.openai?.setWidgetState?.({modelContent:{...state},privateContent:{sessionId,revision:++revision}})?.catch(()=&gt;{});}
+function stop(){endPreview();generation++;clearInterval(timer);timer=null;phase=&#x27;ready&#x27;;$(&#x27;#ep-animated&#x27;).classList.remove(&#x27;ep-flight&#x27;,&#x27;ep-settled&#x27;);}
+function render(){
+ resetDay();$(&#x27;#ep-main-head&#x27;).hidden=state.page===&#x27;settings&#x27;||state.page===&#x27;break&#x27;;$(&#x27;.ep-foot&#x27;).hidden=state.page===&#x27;break&#x27;;$(&#x27;.ep-window&#x27;).classList.toggle(&#x27;ep-browser-mode&#x27;,state.page===&#x27;break&#x27;);
+ $(&#x27;#ep-mode&#x27;).value=state.mode;$(&#x27;#ep-position&#x27;).value=state.position;$(&#x27;#ep-position-field&#x27;).hidden=state.mode===&#x27;badge&#x27;;$(&#x27;#ep-animation-group&#x27;).hidden=state.mode===&#x27;badge&#x27;;$(&#x27;#ep-float&#x27;).hidden=state.mode===&#x27;badge&#x27;;$(&#x27;#ep-float&#x27;).classList.toggle(&#x27;ep-right&#x27;,state.position===&#x27;right&#x27;);$(&#x27;#ep-badge&#x27;).hidden=state.mode!==&#x27;badge&#x27;||state.page!==&#x27;break&#x27;;$(&#x27;#ep-mode-note&#x27;).textContent=state.mode===&#x27;badge&#x27;?&#x27;請將 EyePal 固定在工具列。不彈出提醒。&#x27;:&#x27;在網頁角落顯示提醒。&#x27;;
+ const leaves=$(&#x27;#ep-leaves&#x27;),branches=$(&#x27;#ep-branches&#x27;);leaves.replaceChildren();branches.replaceChildren();
+ const count=2+Math.min(8,Math.max(0,Number(state.completed)||0));
+ // Organic crown: branch tips, varied leaf silhouettes, no stacked tiers.
+ const tips=[[39,23,-100,20,12],[41,24,-12,19,12],[34,31,-126,22,14],[45,35,-15,23,14],[40,43,-55,22,15],[27,39,-140,20,14],[50,44,-8,22,15],[34,52,-112,21,15],[45,56,-40,22,16],[22,48,-160,18,13],[55,53,-8,19,14],[39,64,-70,20,15]];
+ for(let i=0;i&lt;count;i++){
+ const [x,y,tilt,w,h]=tips[i],isNew=pendingLeaf&amp;&amp;state.page===&#x27;home&#x27;&amp;&amp;i===count-1&amp;&amp;state.completed&lt;=8;
+ const leaf=document.createElement(&#x27;span&#x27;);leaf.className=&#x27;ep-leaf&#x27;+(isNew?&#x27; ep-new&#x27;:&#x27;&#x27;);
+ const vars={x:(x-3)+&#x27;px&#x27;,y:(y-2)+&#x27;px&#x27;,w:w+&#x27;px&#x27;,h:h+&#x27;px&#x27;,tilt:tilt+&#x27;deg&#x27;,delay:(-i*.63)+&#x27;s&#x27;,&#x27;leaf-color&#x27;:i%3===0?&#x27;var(--ep-accent)&#x27;:i%3===1?&#x27;var(--ep-front)&#x27;:&#x27;var(--ep-hill)&#x27;};
+ for(const [k,v] of Object.entries(vars))leaf.style.setProperty(&#x27;--&#x27;+k,v);leaves.append(leaf);
+ const base=Math.max(17,y-12),dx=x-40,dy=y-base,branch=document.createElement(&#x27;span&#x27;);branch.className=&#x27;ep-branch&#x27;+(isNew?&#x27; ep-new&#x27;:&#x27;&#x27;);branch.style.setProperty(&#x27;--base&#x27;,base+&#x27;px&#x27;);branch.style.setProperty(&#x27;--length&#x27;,Math.hypot(dx,dy)+&#x27;px&#x27;);branch.style.setProperty(&#x27;--angle&#x27;,Math.atan2(-dy,dx)*180/Math.PI+&#x27;deg&#x27;);branches.append(branch);
+ }
+ $(&#x27;.ep-tree&#x27;).style.setProperty(&#x27;--trunk-height&#x27;,(Math.max(...tips.slice(0,count).map(t=&gt;Math.max(17,t[1]-12)))-9)+&#x27;px&#x27;);
+ if(state.page===&#x27;home&#x27;)pendingLeaf=false;
+ $(&#x27;.ep-tree&#x27;).setAttribute(&#x27;aria-label&#x27;,`今日完成 ${state.completed} 次休息的小樹`);
+ $(&#x27;#ep-tree-caption&#x27;).textContent=state.completed?`今天已休息 ${state.completed} 次`:&#x27;&#x27;;$(&#x27;#ep-tree-caption&#x27;).hidden=!state.completed;
+ $(&#x27;#ep-animation-on&#x27;).checked=state.animationOn;$(&#x27;#ep-animation-controls&#x27;).hidden=!state.animationOn;
+ $(&#x27;#ep-quiet-options&#x27;).hidden=!state.quiet;
+ root.querySelectorAll(&#x27;[data-page]&#x27;).forEach(el=&gt;el.hidden=el.dataset.page!==state.page);
+ $(&#x27;#ep-status&#x27;).textContent=state.running?&#x27;● 提醒開啟&#x27;:&#x27;○ 提醒暫停&#x27;;$(&#x27;#ep-pause&#x27;).textContent=state.running?&#x27;暫停提醒&#x27;:&#x27;恢復提醒&#x27;;$(&#x27;#ep-next&#x27;).textContent=state.running?(state.snoozed?&#x27;05:00&#x27;:&#x27;12:48&#x27;):&#x27;— —&#x27;;$(&#x27;#ep-nextlabel&#x27;).textContent=state.running?&#x27;距離下一次休息&#x27;:&#x27;休息提醒已暫停&#x27;;
+ const reasons={fullscreen:state.quietFullscreen?&#x27;Chrome 全螢幕中&#x27;:null,background:state.quietBackground?&#x27;Chrome 不在前景&#x27;:null,meeting:state.quietMeeting?&#x27;會議網站開啟中&#x27;:null};
+ const reason=state.running&amp;&amp;state.quiet?reasons[appearance.context]:null;
+ $(&#x27;#ep-quiet-reason&#x27;).hidden=!reason;$(&#x27;#ep-quiet-reason&#x27;).textContent=reason?`${reason}，提醒已延後。`:&#x27;&#x27;;
+ if(reason){$(&#x27;#ep-status&#x27;).textContent=&#x27;☾ 勿擾中&#x27;;$(&#x27;#ep-next&#x27;).textContent=&#x27;— —&#x27;;$(&#x27;#ep-nextlabel&#x27;).textContent=&#x27;稍後提醒&#x27;;}
+ $(&#x27;.ep-fill&#x27;).style.opacity=state.running&amp;&amp;!reason?&#x27;1&#x27;:&#x27;.25&#x27;;
+ const t=themes[state.theme],blink=state.theme===&#x27;blink&#x27;,arctic=state.theme===&#x27;arctic&#x27;;
+ $(&#x27;#ep-every&#x27;).textContent=state.work;$(&#x27;#ep-length&#x27;).textContent=state.duration;
+ $(&#x27;#ep-animated&#x27;).hidden=state.page===&#x27;break&#x27;&amp;&amp;!state.animationOn;$(&#x27;#ep-animated&#x27;).classList.toggle(&#x27;ep-arctic&#x27;,arctic);$(&#x27;#ep-animated&#x27;).classList.toggle(&#x27;ep-blink&#x27;,blink);$(&#x27;#ep-animated&#x27;).setAttribute(&#x27;aria-label&#x27;,t.hint);
+ for(const c of [&#x27;.ep-ball&#x27;,&#x27;.ep-fairway&#x27;,&#x27;.ep-flag&#x27;,&#x27;.ep-golfer&#x27;])$(c).hidden=blink||arctic;
+ $(&#x27;.ep-bear&#x27;).hidden=!arctic;$(&#x27;.ep-eyes&#x27;).hidden=!blink;
+ $(&#x27;#ep-guidance&#x27;).textContent=&#x27;看向遠處，休息一下。&#x27;;$(&#x27;#ep-start&#x27;).hidden=true;$(&#x27;.ep-float-bottom&#x27;).hidden=false;
+ $(&#x27;#ep-animation&#x27;).value=state.theme;
+ $(&#x27;#ep-quiet-options&#x27;).disabled=!state.quiet;
+ $(&#x27;#ep-quiet-fullscreen&#x27;).checked=state.quietFullscreen;$(&#x27;#ep-quiet-background&#x27;).checked=state.quietBackground;$(&#x27;#ep-quiet-meeting&#x27;).checked=state.quietMeeting;
+ $(&#x27;#ep-work&#x27;).value=state.work;$(&#x27;#ep-duration&#x27;).value=state.duration;$(&#x27;#ep-quiet&#x27;).checked=state.quiet;$(&#x27;#ep-sound&#x27;).checked=state.sound;$(&#x27;#ep-filteron&#x27;).checked=state.filter;$(&#x27;#ep-filtercontrols&#x27;).hidden=!state.filter;
+ $(&#x27;#ep-language&#x27;).value=state.language;
+ $(&#x27;#ep-warm&#x27;).value=state.warm;$(&#x27;#ep-dim&#x27;).value=state.dim;$(&#x27;#ep-warmvalue&#x27;).textContent=state.warm+&#x27;%&#x27;;$(&#x27;#ep-dimvalue&#x27;).textContent=state.dim+&#x27;%&#x27;;$(&#x27;#ep-sample&#x27;).style.filter=`sepia(${state.warm/100}) brightness(${1-state.dim/100})`;
+ localize();refreshSelects();
+}
+async function prepareAudio(){if(!state.sound)return;try{const A=window.AudioContext||window.webkitAudioContext;if(A){audio=audio||new A();await audio.resume();}}catch{audio=null;}}
+function chime(){if(!audio||audio.state!==&#x27;running&#x27;)return;const o=audio.createOscillator(),g=audio.createGain();o.connect(g);g.connect(audio.destination);o.frequency.value=660;g.gain.setValueAtTime(.07,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.7);o.start();o.stop(audio.currentTime+.7);o.onended=()=&gt;{o.disconnect();g.disconnect();};}
+function enter(next){
+ phase=next;render();let seconds=state.duration;
+ if(next===&#x27;intro&#x27;){seconds=themes[state.theme].seconds;scene.hidden=false;scene.classList.add(&#x27;ep-flight&#x27;);$(&#x27;#ep-start&#x27;).hidden=false;$(&#x27;.ep-float-bottom&#x27;).hidden=true;$(&#x27;#ep-guidance&#x27;).textContent=&#x27;動畫後，看向真正的遠處。&#x27;;}
+ else{scene.hidden=true;$(&#x27;#ep-start&#x27;).hidden=true;}
+ deadline=Date.now()+seconds*1000;$(&#x27;#ep-seconds&#x27;).textContent=seconds;$(&#x27;#ep-badge&#x27;).textContent=seconds;localize();
+}
+function tick(){
+ if(!root.isConnected){stop();return;}
+ const left=Math.max(0,Math.ceil((deadline-Date.now())/1000));$(&#x27;#ep-seconds&#x27;).textContent=left;$(&#x27;#ep-badge&#x27;).textContent=left;if(left)return;
+ if(phase===&#x27;intro&#x27;){enter(&#x27;rest&#x27;);return;}
+ if(state.mode===&#x27;float&#x27;){resetDay();state.completed++;pendingLeaf=true;if(state.sound)chime();}
+ stop();state.page=&#x27;home&#x27;;render();save();
+}
+async function startReminder(){stop();const token=generation;phase=&#x27;loading&#x27;;await prepareAudio();if(token!==generation||state.page!==&#x27;break&#x27;)return;enter(state.mode===&#x27;badge&#x27;||reduced.matches||!state.animationOn?&#x27;rest&#x27;:&#x27;intro&#x27;);timer=setInterval(tick,100);}
+function dismissReminder(){stop();state.page=&#x27;home&#x27;;render();save();}
+$(&#x27;#ep-dismiss&#x27;).addEventListener(&#x27;click&#x27;,dismissReminder);$(&#x27;#ep-demo-back&#x27;).addEventListener(&#x27;click&#x27;,dismissReminder);$(&#x27;#ep-toolbar-icon&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{state.page=&#x27;home&#x27;;render();save();});
+root.querySelectorAll(&#x27;[data-go]&#x27;).forEach(b=&gt;b.addEventListener(&#x27;click&#x27;,()=&gt;{stop();state.page=b.dataset.go;render();save();if(b.hasAttribute(&#x27;data-start-now&#x27;))startReminder();}));
+$(&#x27;#ep-language&#x27;).addEventListener(&#x27;change&#x27;,e=&gt;{endPreview();state.language=e.target.value;render();save();});
+$(&#x27;#ep-animation&#x27;).addEventListener(&#x27;change&#x27;,e=&gt;{endPreview();state.theme=e.target.value;render();save();});
+$(&#x27;#ep-snooze&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{stop();state.snoozed=true;state.page=&#x27;home&#x27;;render();save();});
+$(&#x27;#ep-pause&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{state.running=!state.running;render();save();});
+for(const [id,key,type] of [[&#x27;ep-mode&#x27;,&#x27;mode&#x27;,&#x27;string&#x27;],[&#x27;ep-position&#x27;,&#x27;position&#x27;,&#x27;string&#x27;],[&#x27;ep-animation-on&#x27;,&#x27;animationOn&#x27;,&#x27;bool&#x27;],[&#x27;ep-work&#x27;,&#x27;work&#x27;,&#x27;number&#x27;],[&#x27;ep-duration&#x27;,&#x27;duration&#x27;,&#x27;number&#x27;],[&#x27;ep-quiet&#x27;,&#x27;quiet&#x27;,&#x27;bool&#x27;],[&#x27;ep-quiet-fullscreen&#x27;,&#x27;quietFullscreen&#x27;,&#x27;bool&#x27;],[&#x27;ep-quiet-background&#x27;,&#x27;quietBackground&#x27;,&#x27;bool&#x27;],[&#x27;ep-quiet-meeting&#x27;,&#x27;quietMeeting&#x27;,&#x27;bool&#x27;],[&#x27;ep-sound&#x27;,&#x27;sound&#x27;,&#x27;bool&#x27;],[&#x27;ep-filteron&#x27;,&#x27;filter&#x27;,&#x27;bool&#x27;],[&#x27;ep-warm&#x27;,&#x27;warm&#x27;,&#x27;number&#x27;],[&#x27;ep-dim&#x27;,&#x27;dim&#x27;,&#x27;number&#x27;]]){
+ $(&#x27;#&#x27;+id).addEventListener(&#x27;input&#x27;,e=&gt;{endPreview();state[key]=type===&#x27;bool&#x27;?e.target.checked:type===&#x27;string&#x27;?e.target.value:Number(e.target.value);render();save();});
+}
+$(&#x27;#ep-start&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{if(phase===&#x27;intro&#x27;)enter(&#x27;rest&#x27;);});
+$(&#x27;#ep-preview&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{
+ if(previewTimer){endPreview();return;}
+ render();$(&#x27;#ep-preview-slot&#x27;).append(scene);scene.hidden=false;scene.classList.remove(&#x27;ep-flight&#x27;,&#x27;ep-settled&#x27;);void scene.offsetWidth;scene.classList.add(&#x27;ep-flight&#x27;);$(&#x27;#ep-preview&#x27;).textContent=&#x27;停止預覽&#x27;;localize();
+ previewTimer=setTimeout(endPreview,themes[state.theme].seconds*1000);
+});
+function checkDay(){if(state.treeDay!==today()){resetDay();if(state.page===&#x27;home&#x27;)render();save();}}
+const dayTimer=setInterval(checkDay,30000);document.addEventListener(&#x27;visibilitychange&#x27;,checkDay);
+window.addEventListener(&#x27;openai:set_globals&#x27;,e=&gt;{const snapshot=e.detail?.globals?.widgetState;if(!snapshot)return;const meta=snapshot.privateContent;if(meta?.sessionId===sessionId&amp;&amp;meta.revision&lt;=revision)return;stop();restore(snapshot);render();});
+reduced.addEventListener(&#x27;change&#x27;,()=&gt;{stop();render();});
+window.addEventListener(&#x27;pagehide&#x27;,()=&gt;{stop();clearInterval(dayTimer);audio?.close();});
+const translations={
+&#x27;提醒方式&#x27;:&#x27;Reminder style&#x27;,&#x27;網頁浮窗&#x27;:&#x27;Floating card&#x27;,&#x27;僅圖示倒數&#x27;:&#x27;Icon countdown&#x27;,&#x27;浮窗位置&#x27;:&#x27;Card position&#x27;,&#x27;左下角&#x27;:&#x27;Bottom left&#x27;,&#x27;右下角&#x27;:&#x27;Bottom right&#x27;,&#x27;請將 EyePal 固定在工具列。不彈出提醒。&#x27;:&#x27;Pin EyePal to your toolbar. No pop-up reminders.&#x27;,&#x27;在網頁角落顯示提醒。&#x27;:&#x27;Show a small card in the corner.&#x27;,&#x27;返回首頁&#x27;:&#x27;Back to home&#x27;,&#x27;開啟 EyePal&#x27;:&#x27;Open EyePal&#x27;,&#x27;關閉提醒&#x27;:&#x27;Dismiss reminder&#x27;,&#x27;看向遠處，休息一下。&#x27;:&#x27;Look into the distance.&#x27;,&#x27;約 6 公尺外&#x27;:&#x27;About 20 feet away&#x27;,&#x27;動畫後，看向真正的遠處。&#x27;:&#x27;Then look into the real distance.&#x27;,&#x27;秒&#x27;:&#x27;sec&#x27;,
+&#x27;設定&#x27;:&#x27;Settings&#x27;,&#x27;開啟設定&#x27;:&#x27;Open settings&#x27;,&#x27;← 返回&#x27;:&#x27;← Back&#x27;,&#x27;關閉&#x27;:&#x27;Close&#x27;,&#x27;結束並關閉休息&#x27;:&#x27;End break&#x27;,&#x27;提醒間隔&#x27;:&#x27;Reminder interval&#x27;,&#x27;休息長度&#x27;:&#x27;Break length&#x27;,&#x27;休息動畫&#x27;:&#x27;Break animation&#x27;,&#x27;動畫種類&#x27;:&#x27;Animation&#x27;,&#x27;輕柔眨眼&#x27;:&#x27;Gentle blink&#x27;,&#x27;綠野飛行&#x27;:&#x27;Green flight&#x27;,&#x27;北極漫遊&#x27;:&#x27;Arctic pause&#x27;,&#x27;開始休息前，播放一小段動畫。&#x27;:&#x27;Play a short animation before your break.&#x27;,&#x27;智慧勿擾&#x27;:&#x27;Smart quiet mode&#x27;,&#x27;不方便休息時，延後提醒。&#x27;:&#x27;Defer reminders when you’re busy.&#x27;,&#x27;智慧勿擾適用情境&#x27;:&#x27;Quiet mode conditions&#x27;,&#x27;Chrome 全螢幕時&#x27;:&#x27;Chrome is fullscreen&#x27;,&#x27;切換到其他 App 時&#x27;:&#x27;Another app is in front&#x27;,&#x27;瀏覽會議網站時&#x27;:&#x27;On meeting websites&#x27;,&#x27;依網址判斷，非通話偵測。&#x27;:&#x27;Based on the URL, not call detection.&#x27;,&#x27;休息結束提示音&#x27;:&#x27;End-of-break sound&#x27;,&#x27;開啟後，可以放心把視線移開。&#x27;:&#x27;Hear when your break is over.&#x27;,&#x27;畫面舒適度&#x27;:&#x27;Display comfort&#x27;,&#x27;依喜好調整網頁色調與亮度。&#x27;:&#x27;Adjust page warmth and brightness.&#x27;,&#x27;暖色程度&#x27;:&#x27;Warmth&#x27;,&#x27;降低亮度&#x27;:&#x27;Dimming&#x27;,&#x27;畫面效果預覽&#x27;:&#x27;Display preview&#x27;,&#x27;語言&#x27;:&#x27;Language&#x27;,&#x27;跟隨瀏覽器&#x27;:&#x27;Browser default&#x27;,&#x27;繁體中文&#x27;:&#x27;繁體中文&#x27;,&#x27;▷ 預覽&#x27;:&#x27;▷ Preview&#x27;,&#x27;停止預覽&#x27;:&#x27;Stop preview&#x27;,&#x27;● 提醒開啟&#x27;:&#x27;● Reminders on&#x27;,&#x27;○ 提醒暫停&#x27;:&#x27;○ Paused&#x27;,&#x27;暫停提醒&#x27;:&#x27;Pause&#x27;,&#x27;恢復提醒&#x27;:&#x27;Resume&#x27;,&#x27;提前休息&#x27;:&#x27;Take a break&#x27;,&#x27;距離下一次休息&#x27;:&#x27;Next break in&#x27;,&#x27;休息提醒已暫停&#x27;:&#x27;Reminders paused&#x27;,&#x27;☾ 勿擾中&#x27;:&#x27;☾ Quiet mode&#x27;,&#x27;稍後提醒&#x27;:&#x27;Remind later&#x27;,&#x27;眨眨眼&#x27;:&#x27;A gentle blink&#x27;,&#x27;飛向遠方&#x27;:&#x27;Into the distance&#x27;,&#x27;一點安靜&#x27;:&#x27;A quiet moment&#x27;,&#x27;開始休息&#x27;:&#x27;Start break&#x27;,&#x27;開始&#x27;:&#x27;Start&#x27;,&#x27;略過動畫&#x27;:&#x27;Skip animation&#x27;,&#x27;看看遠處&#x27;:&#x27;Look into the distance&#x27;,&#x27;看向約 6 公尺外，不用盯著倒數。&#x27;:&#x27;Look about 20 feet away. No need to watch the timer.&#x27;,&#x27;結束休息&#x27;:&#x27;End break&#x27;,&#x27;休息完成&#x27;:&#x27;Break complete&#x27;,&#x27;準備好了，再繼續。&#x27;:&#x27;Continue when you’re ready.&#x27;,&#x27;完成&#x27;:&#x27;Done&#x27;,&#x27;秒遠眺&#x27;:&#x27;seconds away&#x27;,&#x27;休息時間到了&#x27;:&#x27;Time for a break&#x27;,&#x27;看遠處，給眼睛一點空白。&#x27;:&#x27;Look away and give your eyes a pause.&#x27;,&#x27;5 分鐘後&#x27;:&#x27;In 5 minutes&#x27;,&#x27;♡ 支持 EyePal · 準備中&#x27;:&#x27;♡ Support EyePal · Coming soon&#x27;,&#x27;支持 EyePal，尚未開放收款&#x27;:&#x27;Support EyePal, payments not available yet&#x27;,&#x27;EyePal 設計預覽&#x27;:&#x27;EyePal design preview&#x27;,&#x27;DESIGN PREVIEW · 互動設計稿／示意資料&#x27;:&#x27;DESIGN PREVIEW · Sample data&#x27;,
+&#x27;輕輕閉合，再自然張開，不用擠眼。&#x27;:&#x27;Close gently, then open naturally.&#x27;,&#x27;白球由近至遠飛過天空。&#x27;:&#x27;A white ball flies into the distance.&#x27;,&#x27;鏡頭緩慢拉近冰原上的北極熊。&#x27;:&#x27;A slow camera zoom toward a polar bear.&#x27;,&#x27;輕柔完整眨眼的示範&#x27;:&#x27;A gentle blink demonstration&#x27;};
+const originals=new WeakMap(),attributeOriginals=new WeakMap();
+function english(){return state.language===&#x27;en&#x27;||(state.language!==&#x27;zh&#x27;&amp;&amp;state.language!==&#x27;en&#x27;&amp;&amp;!((globalThis.chrome?.i18n?.getUILanguage?.()||navigator.language||&#x27;en&#x27;).toLowerCase().startsWith(&#x27;zh&#x27;)));}
+function translate(t){if(translations[t])return translations[t];return t.replace(/^(\d+) 分鐘$/, &#x27;$1 min&#x27;).replace(/^(\d+) 秒$/, &#x27;$1 sec&#x27;).replace(/^今天已休息 (\d+) 次$/,(_,n)=&gt;`${n} ${n===&#x27;1&#x27;?&#x27;break&#x27;:&#x27;breaks&#x27;} today`).replace(/^今日完成 (\d+) 次休息的小樹$/, &#x27;Tree with $1 completed breaks today&#x27;).replace(/^每 $/,&#x27;Every &#x27;).replace(/^ 分鐘提醒 · 遠眺 $/,&#x27; min · Look away for &#x27;).replace(/^ 秒$/,&#x27; sec&#x27;).replace(/^(輕輕眨眼|放鬆一下)，再看向 6 公尺外 (\d+) 秒。$/,(_,a,n)=&gt;`Relax, then look 20 feet away for ${n} seconds.`).replace(/^Chrome 全螢幕中，提醒已延後。$/,&#x27;Chrome is fullscreen. Reminder deferred.&#x27;).replace(/^Chrome 不在前景，提醒已延後。$/,&#x27;Another app is in front. Reminder deferred.&#x27;).replace(/^會議網站開啟中，提醒已延後。$/,&#x27;Meeting website open. Reminder deferred.&#x27;);}
+function localize(){const en=english();root.lang=en?&#x27;en&#x27;:&#x27;zh-Hant&#x27;;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let node;while(node=walker.nextNode()){if(node.parentElement.closest(&#x27;script,style,.ep-select&#x27;))continue;const old=originals.get(node);let source=old&amp;&amp;node.nodeValue===old.output?old.source:node.nodeValue;const trimmed=source.trim();let output=en?(translations[trimmed]?source.replace(trimmed,translations[trimmed]):translate(source)):source;node.nodeValue=output;originals.set(node,{source,output});}root.querySelectorAll(&#x27;[aria-label]&#x27;).forEach(el=&gt;{const old=attributeOriginals.get(el);const now=el.getAttribute(&#x27;aria-label&#x27;);const source=old&amp;&amp;old.output===now?old.source:now;const output=en?translate(source):source;el.setAttribute(&#x27;aria-label&#x27;,output);attributeOriginals.set(el,{source,output});});}
+const selects=[];
+function closeMenus(){selects.forEach(({button,menu})=&gt;{menu.hidden=true;button.setAttribute(&#x27;aria-expanded&#x27;,&#x27;false&#x27;);});}
+function refreshSelects(){selects.forEach(({select,button,menu})=&gt;{const label=document.createElement(&#x27;span&#x27;),arrow=document.createElement(&#x27;span&#x27;);label.textContent=select.selectedOptions[0].textContent;arrow.textContent=&#x27;⌄&#x27;;arrow.setAttribute(&#x27;aria-hidden&#x27;,&#x27;true&#x27;);button.replaceChildren(label,arrow);button.setAttribute(&#x27;aria-label&#x27;,(english()?{ &#x27;ep-mode&#x27;:&#x27;Reminder style&#x27;,&#x27;ep-position&#x27;:&#x27;Card position&#x27;,&#x27;ep-work&#x27;:&#x27;Reminder interval&#x27;,&#x27;ep-duration&#x27;:&#x27;Break length&#x27;,&#x27;ep-animation&#x27;:&#x27;Animation&#x27;,&#x27;ep-language&#x27;:&#x27;Language&#x27;}:{&#x27;ep-mode&#x27;:&#x27;提醒方式&#x27;,&#x27;ep-position&#x27;:&#x27;浮窗位置&#x27;,&#x27;ep-work&#x27;:&#x27;提醒間隔&#x27;,&#x27;ep-duration&#x27;:&#x27;休息長度&#x27;,&#x27;ep-animation&#x27;:&#x27;動畫種類&#x27;,&#x27;ep-language&#x27;:&#x27;語言&#x27;})[select.id]+&#x27;: &#x27;+select.selectedOptions[0].textContent);[...menu.children].forEach((item,i)=&gt;{item.textContent=select.options[i].textContent+(select.selectedIndex===i?&#x27; ✓&#x27;:&#x27;&#x27;);item.setAttribute(&#x27;aria-selected&#x27;,String(select.selectedIndex===i));});});}
+function initSelects(){root.querySelectorAll(&#x27;select&#x27;).forEach(select=&gt;{const wrap=document.createElement(&#x27;div&#x27;);wrap.className=&#x27;ep-select&#x27;;select.after(wrap);select.hidden=true;const button=document.createElement(&#x27;button&#x27;);button.type=&#x27;button&#x27;;button.className=&#x27;ep-select-trigger cursor-interaction&#x27;;button.setAttribute(&#x27;aria-haspopup&#x27;,&#x27;listbox&#x27;);button.setAttribute(&#x27;aria-expanded&#x27;,&#x27;false&#x27;);const menu=document.createElement(&#x27;div&#x27;);menu.className=&#x27;ep-select-menu&#x27;;menu.id=select.id+&#x27;-menu&#x27;;menu.setAttribute(&#x27;role&#x27;,&#x27;listbox&#x27;);menu.hidden=true;button.setAttribute(&#x27;aria-controls&#x27;,menu.id);wrap.append(button,menu);const open=()=&gt;{closeMenus();menu.hidden=false;button.setAttribute(&#x27;aria-expanded&#x27;,&#x27;true&#x27;);menu.classList.toggle(&#x27;ep-up&#x27;,button.getBoundingClientRect().bottom+menu.offsetHeight&gt;innerHeight-20);menu.children[select.selectedIndex].focus();};button.addEventListener(&#x27;click&#x27;,e=&gt;{e.preventDefault();if(menu.hidden)open();else closeMenus();});button.addEventListener(&#x27;keydown&#x27;,e=&gt;{if([&#x27;ArrowDown&#x27;,&#x27;ArrowUp&#x27;].includes(e.key)){e.preventDefault();open();}});[...select.options].forEach((option,i)=&gt;{const item=document.createElement(&#x27;button&#x27;);item.type=&#x27;button&#x27;;item.className=&#x27;cursor-interaction&#x27;;item.setAttribute(&#x27;role&#x27;,&#x27;option&#x27;);menu.append(item);item.addEventListener(&#x27;click&#x27;,e=&gt;{e.preventDefault();select.value=option.value;closeMenus();select.dispatchEvent(new Event([&#x27;ep-animation&#x27;,&#x27;ep-language&#x27;].includes(select.id)?&#x27;change&#x27;:&#x27;input&#x27;,{bubbles:true}));button.focus();});});menu.addEventListener(&#x27;keydown&#x27;,e=&gt;{const items=[...menu.children],i=items.indexOf(document.activeElement);if([&#x27;ArrowDown&#x27;,&#x27;ArrowUp&#x27;,&#x27;Home&#x27;,&#x27;End&#x27;].includes(e.key)){e.preventDefault();items[e.key===&#x27;Home&#x27;?0:e.key===&#x27;End&#x27;?items.length-1:(i+(e.key===&#x27;ArrowDown&#x27;?1:-1)+items.length)%items.length].focus();}if(e.key===&#x27;Escape&#x27;){e.preventDefault();closeMenus();button.focus();}if(e.key===&#x27;Tab&#x27;)closeMenus();});selects.push({select,button,menu});});document.addEventListener(&#x27;click&#x27;,e=&gt;{if(!e.target.closest(&#x27;.ep-select&#x27;))closeMenus();});}
+
+initSelects();
+render();
+function restyle(){root.querySelector(&#x27;.ep-window&#x27;).style.borderRadius=appearance.corners+&#x27;px&#x27;;root.style.setProperty(&#x27;--ep-accent&#x27;,appearance.palette===&#x27;forest&#x27;?&#x27;light-dark(#305a45,#b7d7b6)&#x27;:&#x27;light-dark(#355c75,#adcddd)&#x27;);if(state.page===&#x27;home&#x27;)render();}
+if(globalThis.Tweak){const tweak=new Tweak({container:root,onChange:restyle});tweak.addSelect(appearance,&#x27;palette&#x27;,{label:&#x27;主色方向&#x27;,options:[{label:&#x27;森林綠&#x27;,value:&#x27;forest&#x27;},{label:&#x27;北極藍&#x27;,value:&#x27;arctic&#x27;}]});tweak.addSlider(appearance,&#x27;corners&#x27;,{label:&#x27;視窗圓角&#x27;,min:12,max:24,unit:&#x27;px&#x27;});tweak.addSelect(appearance,&#x27;context&#x27;,{label:&#x27;模擬勿擾狀態&#x27;,options:[{label:&#x27;正常使用&#x27;,value:&#x27;normal&#x27;},{label:&#x27;全螢幕&#x27;,value:&#x27;fullscreen&#x27;},{label:&#x27;其他 App&#x27;,value:&#x27;background&#x27;},{label:&#x27;會議網站&#x27;,value:&#x27;meeting&#x27;}]});}
+})();
+&lt;/script&gt;
+&lt;/div&gt;
+
+&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  if (window.FloatingUIDOM == null) {
+    return;
+  }
+  const { autoUpdate, computePosition, flip, offset, shift, size } =
+    window.FloatingUIDOM;
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+  let lastPointerWasTouch = false;
+  let pinnedByTouch = false;
+
+  const getTrigger = (event) =&gt; {
+    for (const target of event.composedPath()) {
+      if (target?.nodeType === Node.ELEMENT_NODE) {
+        const trigger = target.closest(&quot;[data-tooltip]&quot;);
+        if (trigger) return trigger;
+      }
+    }
+    return null;
+  };
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    pinnedByTouch = false;
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+      updatePosition(trigger, floating);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handlePointer = (event) =&gt; {
+    lastPointerWasTouch =
+      event.type === &quot;pointerdown&quot; &amp;&amp; event.pointerType === &quot;touch&quot;;
+  };
+  const handleTouchClick = (event) =&gt; {
+    const isTouch = event.pointerType === &quot;touch&quot; || lastPointerWasTouch;
+    lastPointerWasTouch = false;
+    if (!isTouch || event.detail === 0) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (
+      trigger == null ||
+      !trigger.isConnected ||
+      getContent(trigger).length === 0 ||
+      (pinnedByTouch &amp;&amp; activeTrigger === trigger)
+    ) {
+      if (pinnedByTouch) {
+        closeTooltip();
+      }
+      return;
+    }
+    openTooltip(trigger);
+    pinnedByTouch = activeTrigger === trigger;
+    window.setTimeout(() =&gt; {
+      if (activeTrigger === trigger &amp;&amp; !trigger.isConnected) {
+        closeTooltip(false);
+      }
+    }, 0);
+  };
+  const handleLeave = (event) =&gt; {
+    if (pinnedByTouch) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    lastPointerWasTouch = false;
+    const trigger = getTrigger(event);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handlers = {
+    pointerover: handlePointerOpen,
+    pointerdown: handlePointer,
+    pointercancel: handlePointer,
+    click: handleTouchClick,
+    pointerout: handleLeave,
+    focusin: handleFocusIn,
+    focusout: handleLeave,
+    keydown: handleKeyDown,
+    contextmenu: handleContextMenu,
+  };
+  const roots = new Map();
+  const handledEvents = new WeakSet();
+  const handleEvent = (event) =&gt; {
+    if (handledEvents.has(event)) return;
+    handledEvents.add(event);
+    handlers[event.type](event);
+  };
+  const discoverRoots = (node) =&gt; {
+    if (node.shadowRoot) listen(node.shadowRoot);
+    for (const element of node.querySelectorAll(&quot;*&quot;)) {
+      if (element.shadowRoot) listen(element.shadowRoot);
+    }
+  };
+  const listen = (root) =&gt; {
+    if (roots.has(root)) return;
+    for (const type of Object.keys(handlers)) root.addEventListener(type, handleEvent);
+    const observer = new window.MutationObserver((records) =&gt; {
+      for (const { addedNodes } of records) {
+        for (const node of addedNodes) {
+          if (node.nodeType === Node.ELEMENT_NODE) discoverRoots(node);
+        }
+      }
+      for (const [root, cleanup] of roots) {
+        if (root.host &amp;&amp; !root.host.isConnected) {
+          cleanup();
+          roots.delete(root);
+        }
+      }
+      if (activeTrigger &amp;&amp; !activeTrigger.isConnected) closeTooltip(false);
+    });
+    observer.observe(root, { childList: true, subtree: true });
+    roots.set(root, () =&gt; {
+      observer.disconnect();
+      for (const type of Object.keys(handlers)) root.removeEventListener(type, handleEvent);
+    });
+    discoverRoots(root);
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    lastPointerWasTouch = false;
+    for (const cleanup of roots.values()) cleanup();
+    roots.clear();
+    tooltip = null;
+  };
+
+  // Events between children of one shadow root never reach the document.
+  listen(document);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-tabs&quot;&gt;
+(() =&gt; {
+  const selector = &#x27;.nav[role=&quot;tablist&quot;] [role=&quot;tab&quot;]&#x27;;
+  const disabled = &#x27;:disabled,[aria-disabled=&quot;true&quot;]&#x27;;
+  const selectTab = (selected) =&gt; {
+    const panelId = selected.getAttribute(&quot;aria-controls&quot;);
+    for (const tab of selected.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;)) {
+      const active = tab === selected;
+      tab.classList.toggle(&quot;active&quot;, active);
+      tab.setAttribute(&quot;aria-selected&quot;, String(active));
+      const id = tab.getAttribute(&quot;aria-controls&quot;);
+      const panel = id &amp;&amp; document.getElementById(id);
+      if (panel != null) {
+        panel.hidden = id !== panelId;
+        if (!panel.hidden &amp;&amp; selected.id) {
+          panel.setAttribute(&quot;aria-labelledby&quot;, selected.id);
+        }
+      }
+    }
+  };
+  const interact = (event) =&gt; {
+    const tab = event.target?.closest?.(selector);
+    if (event.defaultPrevented || tab == null || tab.matches(disabled)) {
+      return;
+    }
+    if (event.type === &quot;click&quot;) {
+      selectTab(tab);
+      return;
+    }
+    const tabs = Array.from(
+      tab.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;),
+    ).filter((candidate) =&gt; !candidate.matches(disabled));
+    const current = tabs.indexOf(tab);
+    let next;
+    if (event.key === &quot;ArrowRight&quot; || event.key === &quot;ArrowDown&quot;) {
+      next = (current + 1) % tabs.length;
+    } else if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowUp&quot;) {
+      next = (current + tabs.length - 1) % tabs.length;
+    } else if (event.key === &quot;Home&quot;) {
+      next = 0;
+    } else if (event.key === &quot;End&quot;) {
+      next = tabs.length - 1;
+    } else {
+      return;
+    }
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next]);
+  };
+
+  for (const list of document.querySelectorAll(&#x27;.nav[role=&quot;tablist&quot;]&#x27;)) {
+    const selected =
+      list.querySelector(&#x27;[role=&quot;tab&quot;][aria-selected=&quot;true&quot;]&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;].active&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;]&#x27;);
+    if (selected != null) {
+      selectTab(selected);
+    }
+  }
+  document.addEventListener(&quot;click&quot;, interact);
+  document.addEventListener(&quot;keydown&quot;, interact);
+  window.addEventListener(&quot;pagehide&quot;, () =&gt; {
+    document.removeEventListener(&quot;click&quot;, interact);
+    document.removeEventListener(&quot;keydown&quot;, interact);
+  }, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+<script>(() => {
+  const frame = document.getElementById("codex-visualization");
+  if (!(frame instanceof HTMLIFrameElement)) {
+    return;
+  }
+  let viewportHeight = globalThis.innerHeight;
+  const storageKey = `codex:visualization-widget-state-v2:${JSON.stringify([
+    globalThis.location.pathname,
+    globalThis.location.search,
+  ])}`;
+  const parseState = (serializedState) => {
+    if (
+      typeof serializedState !== "string" ||
+      new TextEncoder().encode(serializedState).length > 16 * 1024
+    ) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    /** @type {unknown} */
+    const state = JSON.parse(serializedState);
+    if (
+      state == null ||
+      typeof state !== "object" ||
+      Array.isArray(state) ||
+      ("imageIds" in state &&
+        (!Array.isArray(state.imageIds) || state.imageIds.length > 0))
+    ) {
+      throw new TypeError("Widget state must be a JSON object");
+    }
+    const storedState = { modelContent: null, privateContent: null, ...state };
+    const canonicalState = JSON.stringify(
+      storedState,
+      (_key, /** @type {unknown} */ value) => {
+        if (typeof value === "number" && !Number.isFinite(value)) {
+          throw new TypeError("Widget state must contain finite numbers");
+        }
+        return value;
+      },
+    );
+    if (new TextEncoder().encode(canonicalState).length > 16 * 1024) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    return storedState;
+  };
+  let storage = null;
+  let state = null;
+  try {
+    const localStorage = globalThis.localStorage;
+    const probeKey = `${storageKey}:probe`;
+    localStorage.setItem(probeKey, "1");
+    localStorage.removeItem(probeKey);
+    storage = localStorage;
+    const savedState = storage.getItem(storageKey);
+    if (savedState != null) {
+      try {
+        state = parseState(savedState);
+      } catch {
+        // Invalid saved state does not disable future writes.
+      }
+    }
+  } catch {
+    storage = null;
+  }
+  const initialGlobals = {
+    widgetState: state,
+    statePersistence: storage == null ? "none" : "local",
+  };
+
+  const channel = new MessageChannel();
+  channel.port1.addEventListener("message", (event) => {
+    const data = event.data;
+    if (typeof data !== "object" || data == null) {
+      return;
+    }
+    if (data.type === "widget-state-write") {
+      if (!Number.isSafeInteger(data.id) || data.id <= 0) {
+        return;
+      }
+      let ok = false;
+      try {
+        if (storage != null) {
+          const state = parseState(data.state);
+          storage.setItem(storageKey, JSON.stringify(state));
+          ok = true;
+        }
+      } catch {
+        // Storage denial, quota limits, and invalid state return a failed receipt.
+      }
+      channel.port1.postMessage({
+        type: "widget-state-result",
+        id: data.id,
+        ok,
+      });
+      return;
+    }
+    if (data.type === "height") {
+      const height = data.height;
+      if (
+        typeof height === "number" &&
+        Number.isFinite(height) &&
+        height >= 0 &&
+        height <= 10_000
+      ) {
+        frame.style.height = Math.ceil(height) + "px";
+      }
+      return;
+    }
+    if (data.type === "scroll-to") {
+      const top = data.top;
+      if (
+        typeof top === "number" &&
+        Number.isFinite(top) &&
+        top >= 0 &&
+        globalThis.navigator.userActivation?.isActive === true
+      ) {
+        globalThis.scrollTo({
+          top: Math.ceil(
+            globalThis.scrollY + frame.getBoundingClientRect().top + top,
+          ),
+        });
+      }
+      return;
+    }
+    if (data.type === "open-external") {
+      const rawHref = data.href;
+      if (typeof rawHref !== "string") {
+        return;
+      }
+      let href;
+      try {
+        const url = new URL(rawHref, document.baseURI);
+        if (url.protocol !== "https:") {
+          return;
+        }
+        href = url.href;
+      } catch {
+        return;
+      }
+      if (globalThis.navigator.userActivation?.isActive === true) {
+        const anchor = document.createElement("a");
+        anchor.href = href;
+        anchor.rel = "noopener noreferrer";
+        anchor.target = "_blank";
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+      }
+      return;
+    }
+    if (data.type === "follow-up") {
+      const prompt = data.prompt;
+      if (
+        typeof prompt !== "string" ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      const title = data.title;
+      globalThis.prompt(typeof title === "string" ? title : prompt, prompt);
+    }
+  });
+  channel.port1.start();
+  const srcdoc = frame.dataset.srcdoc;
+  if (srcdoc == null) {
+    return;
+  }
+  globalThis.addEventListener("resize", () => {
+    const height = Number.parseFloat(frame.style.height);
+    if (!Number.isFinite(height) || height <= viewportHeight) {
+      frame.style.removeProperty("height");
+    }
+    viewportHeight = globalThis.innerHeight;
+    channel.port1.postMessage({ type: "measure" });
+  });
+  frame.addEventListener(
+    "load",
+    () => {
+      frame.contentWindow?.postMessage(
+        { type: "codex-visualization-initialize" },
+        "*",
+        [channel.port2],
+      );
+    },
+    { once: true },
+  );
+  // Match the trusted bootstrap element, not the same text in an authored title.
+  frame.srcdoc = srcdoc.replace(
+    '<script type="application/json" id="codex-visualization-widget-state">__CODEX_VISUALIZATION_WIDGET_STATE__<\/script>',
+    () =>
+      '<script type="application/json" id="codex-visualization-widget-state">' +
+      JSON.stringify(initialGlobals).replaceAll("<", "\\u003c") +
+      "<\/script>",
+  );
+  delete frame.dataset.srcdoc;
+})();
+</script>
+</body>
+</html>

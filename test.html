@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>濾鏡測試頁面</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .color-box {
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            display: inline-block;
+            border-radius: 4px;
+        }
+        .red { background-color: #ff0000; }
+        .green { background-color: #00ff00; }
+        .blue { background-color: #0000ff; }
+        .yellow { background-color: #ffff00; }
+        .purple { background-color: #ff00ff; }
+        .cyan { background-color: #00ffff; }
+    </style>
+</head>
+<body>
+    <h1>護眼濾鏡測試頁面</h1>
+    
+    <div class="test-section">
+        <h2>使用方法</h2>
+        <p>1. 開啟 EyePal 擴展的 popup</p>
+        <p>2. 點擊"開關濾鏡"按鈕或使用快捷鍵 Alt+Shift+F</p>
+        <p>3. 觀察下面的顏色和文字是否有濾鏡效果</p>
+        <p>4. 開啟瀏覽器開發者工具 (F12) 查看 Console 日誌</p>
+    </div>
+    
+    <div class="test-section">
+        <h2>顏色測試</h2>
+        <div class="color-box red"></div>
+        <div class="color-box green"></div>
+        <div class="color-box blue"></div>
+        <div class="color-box yellow"></div>
+        <div class="color-box purple"></div>
+        <div class="color-box cyan"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>文字測試</h2>
+        <p>這是正常的黑色文字，啟用濾鏡後應該會變得偏暖色調。</p>
+        <p style="color: #ff0000;">這是紅色文字</p>
+        <p style="color: #0000ff;">這是藍色文字</p>
+        <p style="color: #00aa00;">這是綠色文字</p>
+    </div>
+    
+    <div class="test-section">
+        <h2>濾鏡狀態檢查</h2>
+        <button onclick="checkOverlay()">檢查濾鏡 Overlay</button>
+        <button onclick="checkStorage()">檢查設定</button>
+        <button onclick="testToggle()">測試切換</button>
+        <div id="status"></div>
+    </div>
+    
+    <script>
+        function checkOverlay() {
+            const overlay = document.getElementById('__eyecare_overlay__');
+            const status = document.getElementById('status');
+            if (overlay) {
+                status.innerHTML = `
+                    <p>✅ 濾鏡 Overlay 存在</p>
+                    <p>backdropFilter: ${overlay.style.backdropFilter}</p>
+                    <p>WebkitBackdropFilter: ${overlay.style.WebkitBackdropFilter}</p>
+                `;
+            } else {
+                status.innerHTML = '<p>❌ 濾鏡 Overlay 不存在</p>';
+            }
+        }
+        
+        async function checkStorage() {
+            try {
+                const settings = await new Promise((resolve) => {
+                    chrome.storage.sync.get(null, resolve);
+                });
+                const status = document.getElementById('status');
+                status.innerHTML = `
+                    <p>存儲設定:</p>
+                    <pre>${JSON.stringify(settings, null, 2)}</pre>
+                `;
+            } catch (error) {
+                document.getElementById('status').innerHTML = `<p>❌ 無法讀取設定: ${error.message}</p>`;
+            }
+        }
+        
+        async function testToggle() {
+            try {
+                const response = await chrome.runtime.sendMessage({ 
+                    type: "COMMAND_TOGGLE_FILTER" 
+                });
+                const status = document.getElementById('status');
+                status.innerHTML = `
+                    <p>切換響應: ${JSON.stringify(response)}</p>
+                `;
+            } catch (error) {
+                document.getElementById('status').innerHTML = `<p>❌ 切換失敗: ${error.message}</p>`;
+            }
+        }
+        
+        // 自動檢查狀態
+        window.addEventListener('load', () => {
+            setTimeout(checkOverlay, 500);
+        });
+    </script>
+</body>
+</html>

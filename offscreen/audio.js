@@ -1,0 +1,1 @@
+chrome.runtime.onMessage.addListener((msg,_sender,reply)=>{if(msg.target!=='eyepal-audio')return;const audio=document.getElementById('chime');audio.volume=.18;audio.currentTime=0;audio.play().then(()=>reply({ok:true}),()=>reply({ok:false}));return true;});

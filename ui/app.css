@@ -1,0 +1,165 @@
+/* Runtime UI styles. Animation scenes live in shared/scene.js. */
+#eyepal-app{--ep-bg:light-dark(#fafbf7,#18221f);--ep-ink:light-dark(#213e34,#e3ede6);--ep-muted:light-dark(#65776d,#a7b9af);--ep-line:light-dark(#e1e8df,#34473e);--ep-soft:light-dark(#eef2e9,#25372d);--ep-accent:light-dark(#305a45,#b7d7b6);--ep-on:light-dark(#fff,#173023);--ep-sky:light-dark(#e5eee8,#253e38);--ep-hill:light-dark(#bdcfb4,#3b5745);--ep-front:light-dark(#8eaa87,#2a4436);font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ep-ink);width:100%}
+#eyepal-app *{box-sizing:border-box}
+#eyepal-app [hidden]{display:none!important}
+#eyepal-app .ep-window{max-width:390px;margin:8px auto;background:var(--ep-bg);border:1px solid var(--ep-line);border-radius:24px;overflow:hidden}
+#eyepal-app .ep-head{display:flex;align-items:center;justify-content:space-between;padding:23px 24px 17px;gap:12px}
+#eyepal-app .ep-brand{display:flex;align-items:center;gap:9px;font-size:21px;font-weight:600;letter-spacing:-.7px}
+#eyepal-app .ep-brand i,#eyepal-app .ep-brand svg{width:24px;height:24px}
+#eyepal-app button,#eyepal-app select,#eyepal-app input{font:inherit;color:inherit}
+#eyepal-app button{border:0;background:transparent;border-radius:12px;padding:10px 12px;display:inline-flex;gap:7px;align-items:center;justify-content:center}
+#eyepal-app button:hover{background:var(--ep-soft)}
+#eyepal-app button:focus-visible,#eyepal-app a:focus-visible{outline:2px solid var(--ep-accent);outline-offset:3px}
+#eyepal-app .ep-icon{border:1px solid var(--ep-line);padding:8px;font-size:12px;gap:5px}
+#eyepal-app .ep-content{padding:0 24px 22px}
+#eyepal-app h2{font-size:26px;line-height:1.4;letter-spacing:-.6px;font-weight:500;margin:7px 0}
+#eyepal-app p{margin:7px 0;color:var(--ep-muted)}
+#eyepal-app .ep-small{font-size:12px}
+#eyepal-app .ep-time-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#eyepal-app .ep-time{font-size:44px;letter-spacing:-2px;line-height:1.2;font-variant-numeric:tabular-nums;font-weight:400;margin:5px 0 15px}
+#eyepal-app .ep-pill{font-size:11px;background:var(--ep-soft);padding:5px 9px;border-radius:20px;color:var(--ep-accent);white-space:nowrap}
+#eyepal-app .ep-track{height:4px;background:var(--ep-soft);border-radius:10px;margin:0 0 22px;overflow:hidden}
+#eyepal-app .ep-fill{height:100%;width:38%;background:var(--ep-accent)}
+#eyepal-app .ep-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:15px 24px;border-top:1px solid var(--ep-line);font-size:11px;color:var(--ep-muted)}
+#eyepal-app .ep-foot a{display:flex;gap:6px;align-items:center;text-decoration:none;font-size:12px;color:var(--ep-ink);padding:5px 0}
+@keyframes ep-flight{0%{transform:translate(0,0) scale(1)}55%{transform:translate(80px,-90px) scale(.45)}100%{transform:translate(140px,-66px) scale(.08);opacity:.3}}
+@keyframes ep-retreat{to{transform:translate(35px,-12px) scale(.55)}}
+#eyepal-app .ep-field{padding:15px 0;border-bottom:1px solid var(--ep-line)}
+#eyepal-app .ep-field label{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#eyepal-app select{background:var(--ep-soft);border:1px solid var(--ep-line);padding:7px;border-radius:8px;max-width:135px}
+#eyepal-app input[type=checkbox]{accent-color:var(--ep-accent);width:19px;height:19px}
+#eyepal-app details{border-bottom:1px solid var(--ep-line);padding:17px 0}
+#eyepal-app summary{list-style:none;display:flex;justify-content:space-between;gap:8px}
+#eyepal-app summary::-webkit-details-marker{display:none}
+#eyepal-app input[type=range]{width:100%;accent-color:var(--ep-accent);margin:12px 0}
+#eyepal-app .ep-sample{padding:18px;border-radius:12px;background:var(--ep-soft);margin-top:14px}
+@media (max-width:360px){#eyepal-app .ep-content{padding:0 18px 20px}
+#eyepal-app .ep-head{padding:20px 18px 15px}
+#eyepal-app h2{font-size:24px}
+#eyepal-app .ep-foot{padding:14px 18px}}
+@keyframes ep-cloud-drift{to{transform:translateX(32px)}}
+@keyframes ep-sun-rise{from{transform:translateY(10px)}to{transform:translateY(0)}}
+#eyepal-app #ep-animated{height:235px}
+@keyframes ep-golf-arc{0%,12%{left:26%;top:77%;transform:scale(1);opacity:1}25%{left:36%;top:40%;transform:scale(.8)}40%{left:48%;top:22%;transform:scale(.56)}55%{left:59%;top:20%;transform:scale(.38)}72%{left:69%;top:32%;transform:scale(.23)}86%{left:77%;top:51%;transform:scale(.13);opacity:1}91%{left:78%;top:49%;transform:scale(.1)}100%{left:79%;top:53%;transform:scale(.08);opacity:.6}}
+@keyframes ep-swing{0%{transform:rotate(-95deg)}60%{transform:rotate(45deg)}100%{transform:rotate(-160deg)}}
+@keyframes ep-bear-walk{from{left:48%;transform:scale(.47)}to{left:64%;transform:scale(.36)}}
+@keyframes ep-bear-step{from{transform:rotate(-15deg)}to{transform:rotate(15deg)}}
+@keyframes ep-gaze-circle{from{transform:rotate(0) translateY(-60px) rotate(0)}to{transform:rotate(360deg) translateY(-60px) rotate(-360deg)}}
+#eyepal-app button:disabled{opacity:.55}
+@media (prefers-reduced-motion:reduce){#eyepal-app *,#eyepal-app *:before,#eyepal-app *:after{animation:none!important;transition:none!important}}
+#eyepal-app .ep-window{max-width:340px;border-radius:18px}
+#eyepal-app .ep-head{padding:14px 18px 10px}
+#eyepal-app .ep-brand{font-size:19px}
+#eyepal-app .ep-content{padding:0 18px 12px}
+#eyepal-app h2{font-size:21px;margin:8px 0}
+#eyepal-app .ep-time{font-size:38px;margin:4px 0 10px}
+#eyepal-app .ep-track{margin-bottom:14px}
+#eyepal-app .ep-foot{padding:10px 18px;font-size:10px;gap:6px}
+#eyepal-app #ep-animated{height:200px;margin:12px 0;border-radius:14px}
+@keyframes ep-complete-blink{0%,15%,100%{transform:scaleY(1)}38%,62%{transform:scaleY(.045)}85%{transform:scaleY(1)}}
+#eyepal-app [data-page=home]{padding-top:14px}
+#eyepal-app [data-page=home] .ep-time{font-size:52px;font-weight:400;letter-spacing:-2.5px;margin:12px 0 4px}
+#eyepal-app .ep-timer-context{margin:0 0 19px;font-size:12px;color:var(--ep-muted)}
+#eyepal-app .ep-actions{display:flex;gap:9px;margin:17px 0}
+#eyepal-app .ep-actions button{flex:1;border:1px solid var(--ep-line);border-radius:10px;font-size:13px;padding:9px 7px}
+#eyepal-app .ep-actions #ep-pause{background:var(--ep-soft)}
+#eyepal-app .ep-quiet-note{display:flex;align-items:center;gap:7px;margin:10px 0 4px;font-size:11px;color:var(--ep-muted)}
+#eyepal-app .ep-timer-art{display:flex;align-items:center;justify-content:space-between;gap:10px}
+@keyframes ep-buddy-blink{0%,35%,65%,100%{transform:scaleY(1)}47%,53%{transform:scaleY(.12)}}
+#eyepal-app .ep-mini-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0}
+#eyepal-app .ep-mini-heading h2{margin:0;font-size:18px}
+#eyepal-app fieldset{margin:8px 0 0;padding:0;border:0;min-width:0}
+#eyepal-app fieldset:disabled{opacity:.45}
+#eyepal-app .ep-setting-sub{font-size:11px;color:var(--ep-muted);margin:5px 0 0}
+#eyepal-app .ep-tree{position:relative;width:70px;height:80px;flex:0 0 70px;margin-right:4px;background:radial-gradient(ellipse at 50% 90%,var(--ep-soft) 0 35%,transparent 36%)}
+#eyepal-app .ep-trunk{position:absolute;width:4px;height:52px;left:33px;bottom:8px;background:var(--ep-accent);border-radius:4px}
+#eyepal-app .ep-leaf{position:absolute;width:23px;height:13px;background:var(--ep-front);border-radius:2px 16px 2px 16px;left:12px;bottom:calc(18px + var(--row)*9px);transform:rotate(22deg);transform-origin:right bottom}
+#eyepal-app .ep-leaf:nth-child(even){left:35px;transform:rotate(-22deg);border-radius:16px 2px 16px 2px;transform-origin:left bottom}
+#eyepal-app .ep-leaf.ep-new{animation:ep-leaf-grow 1.4s ease-out both}
+@keyframes ep-leaf-grow{from{scale:0}to{scale:1}}
+#eyepal-app #ep-tree-caption{margin:3px 0 10px;font-size:11px}
+#eyepal-app [data-page=settings]{padding-top:12px}
+#eyepal-app .ep-setting-body{margin-top:12px;padding:12px;background:var(--ep-soft);border-radius:10px}
+#eyepal-app .ep-setting-body label{padding:5px 0;font-size:12px}
+#eyepal-app .ep-preview-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#eyepal-app input[role=switch]{appearance:none;flex:0 0 36px;width:36px;height:22px;background:var(--ep-line);border-radius:12px;position:relative;margin:0}
+#eyepal-app input[role=switch]:after{content:"";position:absolute;width:16px;height:16px;left:3px;top:3px;border-radius:50%;background:var(--ep-bg)}
+#eyepal-app input[role=switch]:checked{background:var(--ep-accent)}
+#eyepal-app input[role=switch]:checked:after{left:17px;background:var(--ep-on)}
+@keyframes ep-camera-in{from{transform:scale(1)}to{transform:scale(2.6)}}
+#eyepal-app #ep-preview-slot #ep-animated{height:170px;margin-bottom:0}
+#eyepal-app .ep-trunk{height:var(--trunk-height,16px);transition:height 1.4s ease-out}
+#eyepal-app .ep-leaf{animation:ep-leaf-breeze 9s ease-in-out infinite;animation-delay:calc(var(--row)*-.7s)}
+#eyepal-app .ep-leaf.ep-new{animation:ep-leaf-grow 1.4s ease-out both,ep-leaf-breeze 9s 1.4s ease-in-out infinite}
+@keyframes ep-leaf-breeze{0%,35%,70%,100%{rotate:0deg}48%{rotate:3deg}58%{rotate:-2deg}}
+@keyframes ep-look{0%,10%,52%,100%{translate:0}22%,27%{translate:-10px}38%,43%{translate:10px}}
+@keyframes ep-lids{0%,55%,65%,78%,88%,100%{clip-path:inset(0 round 23px)}60%,83%{clip-path:inset(49% 0 round 23px)}}
+#eyepal-app .ep-select{position:relative;min-width:110px;max-width:180px}
+#eyepal-app .ep-select-trigger{width:100%;justify-content:space-between;border:1px solid var(--ep-line);border-radius:9px;background:var(--ep-bg);padding:7px 10px;font-size:12px;text-align:left}
+#eyepal-app .ep-select-menu{position:absolute;right:0;top:calc(100% + 5px);min-width:100%;width:max-content;max-width:220px;padding:5px;background:var(--ep-bg);border:1px solid var(--ep-line);border-radius:11px;box-shadow:0 8px 24px #0002;z-index:30}
+#eyepal-app .ep-select-menu.ep-up{top:auto;bottom:calc(100% + 5px)}
+#eyepal-app .ep-select-menu button{display:flex;width:100%;justify-content:space-between;gap:16px;font-size:12px;padding:9px 10px;white-space:nowrap}
+#eyepal-app .ep-select-menu button[aria-selected=true]{background:var(--ep-soft)}
+#eyepal-app .ep-window{overflow:visible}
+#eyepal-app #ep-preview{font-size:12px;padding:7px 4px;white-space:nowrap;color:var(--ep-accent)}
+#eyepal-app .ep-preview-row{flex-wrap:wrap}
+#eyepal-app .ep-field>label{flex-wrap:wrap}
+#eyepal-app #ep-toolbar-icon{position:relative;width:36px;height:36px;padding:6px}
+#eyepal-app #ep-badge{position:absolute;right:-3px;bottom:-2px;background:var(--ep-accent);color:var(--ep-on);font-size:11px;line-height:16px;min-width:20px;border-radius:4px;font-variant-numeric:tabular-nums}
+#eyepal-app #ep-dismiss{position:absolute;right:5px;top:5px;width:32px;height:32px;padding:0;font-size:20px;z-index:5;color:var(--ep-muted)}
+#eyepal-app #ep-guidance{margin:0 22px 10px 0;font-size:14px;color:var(--ep-ink)}
+#eyepal-app #ep-start svg{width:13px;height:13px}
+#eyepal-app .ep-select-trigger>span:first-child{flex:1}
+#eyepal-app .ep-select-trigger>span:last-child{flex:0 0 auto;color:var(--ep-muted)}
+#eyepal-app .ep-select{min-width:92px;max-width:178px}
+#eyepal-app .ep-tree{width:80px;flex-basis:80px;height:82px}
+#eyepal-app .ep-trunk{left:39px;bottom:9px;width:3px;height:var(--trunk-height,15px);background:light-dark(#71856a,#9aaa88)}
+#eyepal-app .ep-branch{position:absolute;left:40px;bottom:var(--base);height:1.5px;width:var(--length);background:light-dark(#71856a,#9aaa88);transform-origin:left center;transform:rotate(var(--angle));border-radius:3px}
+#eyepal-app .ep-leaf,#eyepal-app .ep-leaf:nth-child(even){left:var(--x);bottom:var(--y);width:var(--w);height:var(--h);border-radius:70% 70% 65% 8%;transform:rotate(var(--tilt));transform-origin:15% 85%;background:var(--leaf-color);animation-delay:var(--delay)}
+#eyepal-app .ep-leaf.ep-new{animation:ep-bud-open 1.8s cubic-bezier(.2,.7,.3,1) both,ep-leaf-breeze 9s 1.8s ease-in-out infinite}
+#eyepal-app .ep-branch.ep-new{animation:ep-branch-grow 1.6s ease-out both}
+@keyframes ep-bud-open{0%{scale:.1 .25;filter:brightness(1.15)}35%{scale:.35 .6}100%{scale:1;filter:brightness(1)}}
+@keyframes ep-branch-grow{from{scale:0 1}to{scale:1}}
+#eyepal-app #ep-scene-slot{position:relative;display:flow-root}
+html{color-scheme:light dark}
+body{margin:0;background:light-dark(#fafbf7,#18221f)}
+body.popup{width:340px;max-height:580px;overflow-y:auto}
+body.options{padding:16px}
+#eyepal-app .ep-window{margin:0 auto;border:0}
+#eyepal-app .ep-foot{font-size:11px}
+#eyepal-app button{cursor:pointer}
+#eyepal-app .ep-head{min-height:57px}
+#eyepal-app .ep-brand{gap:8px}
+#eyepal-app .ep-field{padding:13px 0}
+#eyepal-app #ep-error{padding:0 18px;font-size:12px;color:light-dark(#8b4231,#eeb19b)}
+#eyepal-app .ep-select-menu{max-width:230px}
+#eyepal-app .ep-select-trigger{min-height:36px}
+#eyepal-app .ep-preview-row{align-items:center}
+#eyepal-app .ep-foot{justify-content:flex-end}
+#eyepal-app .ep-domains{margin-top:16px}
+#eyepal-app #ep-domain-form{display:flex;gap:8px}
+#eyepal-app #ep-domain-input{min-width:0;flex:1;width:100%;padding:8px;border:1px solid var(--ep-line);border-radius:8px;background:transparent;color:var(--ep-ink)}
+#eyepal-app .ep-domain-row{display:flex;gap:8px;align-items:center;justify-content:space-between;padding-top:10px;font-size:12px}
+#eyepal-app .ep-domain-row span{overflow-wrap:anywhere}
+#eyepal-app .ep-domain-row button{flex-shrink:0}
+#eyepal-app .ep-actions [data-start-now]{flex:0 0 auto;margin-left:auto;padding:9px 4px;border-color:transparent;background:transparent;color:var(--ep-muted);font-size:12px}
+#eyepal-app .ep-actions [data-start-now]:hover{color:var(--ep-ink);text-decoration:underline}
+#eyepal-app .ep-actions #ep-pause{flex:0 0 auto;padding-inline:14px}
+#eyepal-app .ep-timer-controls{display:flex;align-items:center;gap:5px;position:relative;flex-shrink:0}
+#eyepal-app .ep-timer-controls .ep-pill{padding:4px 6px;font-size:10px}
+#eyepal-app .ep-timer-controls #ep-pause{font:inherit;font-size:11px;white-space:nowrap;padding:5px 6px;border:0;border-radius:7px;background:transparent;color:var(--ep-muted)}
+#eyepal-app .ep-timer-controls #ep-pause:hover{background:var(--ep-soft);color:var(--ep-ink)}
+#eyepal-app .ep-time-row>.ep-small{min-width:0}
+#eyepal-app .ep-actions{margin:10px 0}
+#eyepal-app .ep-timer-controls #ep-pause{width:30px;height:30px;display:grid;place-items:center;font-size:15px;padding:0;border:1px solid var(--ep-line);border-radius:50%;color:var(--ep-ink)}
+#eyepal-app .ep-actions{align-items:center;justify-content:space-between;gap:10px}
+#eyepal-app .ep-actions #ep-tree-caption{margin:0;font-size:11px;color:var(--ep-muted)}
+#eyepal-app .ep-actions [data-start-now]{white-space:nowrap}
+#eyepal-app .ep-actions [data-start-now]{padding:7px 14px;min-height:32px;border:1px solid transparent;border-radius:999px;background:var(--ep-soft);color:var(--ep-accent);font-size:12px;line-height:1.4;text-decoration:none}
+#eyepal-app .ep-actions [data-start-now]:hover:not(:disabled){background:color-mix(in srgb,var(--ep-soft) 88%,var(--ep-accent));color:var(--ep-accent);text-decoration:none}
+#eyepal-app .ep-actions [data-start-now]:focus-visible{outline:2px solid var(--ep-accent);outline-offset:3px}
+#eyepal-app .ep-actions [data-start-now]:disabled{opacity:.5;cursor:default}
+#eyepal-app .ep-feedback-row{padding:18px 0;text-align:right;font-size:12px}
+#eyepal-app .ep-feedback-row a{color:var(--ep-muted);text-decoration:none}
+#eyepal-app a[aria-disabled=true]{opacity:.55;cursor:default}
+#eyepal-app .ep-feedback-row a[href]:hover{text-decoration:underline}
