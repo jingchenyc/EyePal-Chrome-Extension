@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 — unreleased
+
+- Add "Remind me in 5 min" to automatic reminder cards. It never counts as a completed break.
+- Localize the store name, summary and shortcut label in English and Traditional Chinese.
+- Add a store rating link in settings and point the READMEs to the published listing.
+
 ## 0.4.0 — 2026-11-03
 
 - Match known meeting URL paths instead of blocking entire provider websites; custom domains still cover every path.

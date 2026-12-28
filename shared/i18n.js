@@ -292,6 +292,14 @@ EyePal.messages={
     "zh": "提供建議 ↗",
     "en": "Send feedback ↗"
   },
+  "remind_me_in_5_min": {
+    "zh": "5 分鐘後再提醒",
+    "en": "Remind me in 5 min"
+  },
+  "rate_eyepal": {
+    "zh": "到商店評分 ↗",
+    "en": "Rate EyePal ↗"
+  },
   "coming_soon": {
     "zh": "尚未開放",
     "en": "Coming soon"

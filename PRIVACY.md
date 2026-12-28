@@ -1,6 +1,6 @@
 # EyePal privacy policy
 
-Updated: 2026-11-03. Applies to version 0.4.0. [繁體中文](PRIVACY.zh-TW.md)
+Updated: 2026-11-03. Applies to versions 0.4.0–0.5.0. [繁體中文](PRIVACY.zh-TW.md)
 
 EyePal sends no usage data to the developer. It has no analytics, advertising, tracking SDK, remote fonts or remote animations. The optional support link opens Stripe; a separate feedback form is not configured.
 

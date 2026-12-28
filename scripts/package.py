@@ -10,7 +10,7 @@ manifest = json.loads((root / 'manifest.json').read_text())
 out = root / 'dist' / f"eyepal-{manifest['version']}.zip"
 out.parent.mkdir(exist_ok=True)
 files = [root / 'manifest.json', root / 'LICENSE', root / 'PRIVACY.md', root / 'PRIVACY.zh-TW.md']
-for directory in ['background', 'content', 'shared', 'ui', 'offscreen', 'icons']:
+for directory in ['_locales', 'background', 'content', 'shared', 'ui', 'offscreen', 'icons']:
     files.extend(p for p in (root / directory).rglob('*') if p.is_file() and not p.name.startswith('.') and p.name != 'template.html')
 with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as archive:
     for file in sorted(files):

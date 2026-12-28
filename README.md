@@ -16,7 +16,9 @@ A small Chrome extension that reminds you to look away from your screen, with op
 
 ## Try it
 
-**Development release — not yet published to the Chrome Web Store.** Requires Chrome 123+.
+**[Add EyePal from the Chrome Web Store](https://chromewebstore.google.com/detail/ggnajgjcjloiniedlnimamegnmohffoe)** (Chrome 123+).
+
+To run the development version instead:
 
 1. Download or clone this repository.
 2. Open `chrome://extensions` and enable Developer mode.
@@ -30,6 +32,7 @@ To update, reload EyePal on the extensions page and refresh your existing web ta
 - A translucent corner card reminds you to look at a real distant object. The default interval is 20 minutes, with a 20-second break.
 - Optional blink, golf and Arctic introductions disappear before the look-away countdown. Animation and display filters are off by default.
 - Quiet mode skips automatic reminders while the current Chrome window is fullscreen or another app is in front. Known meeting pages in background tabs also count. A skipped reminder starts a fresh full interval.
+- Busy right now? **Remind me in 5 min** on the card brings the reminder back once, without counting a break.
 - Add your own quiet domains, including subdomains. Website matching is not call or screen-sharing detection.
 - **Ⅱ** silences reminders for one hour; **▶** resumes them. The settings switch pauses indefinitely. Resuming starts a full interval.
 - **Take a break** is a deliberate action that bypasses meeting and quiet settings without clearing them. Leaving the target page still cancels the card.

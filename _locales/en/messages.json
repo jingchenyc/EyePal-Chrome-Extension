@@ -1,0 +1,11 @@
+{
+  "ext_name": {
+    "message": "EyePal: Eye Break Reminder"
+  },
+  "ext_description": {
+    "message": "20-20-20 eye break reminders that skip meetings and fullscreen. A small corner card and a tree that grows. No account."
+  },
+  "cmd_toggle_filter": {
+    "message": "Toggle display warmth and dimming"
+  }
+}
