@@ -1,6 +1,6 @@
 /* MV3: timestamps are persisted; popup lifetime never owns a reminder. */
 importScripts('../shared/core.js');
-const WORK='eyecare_work_alarm', END='eyepal_break_end';
+const WORK='eyecare_work_alarm', END='eyepal_break_end', SNOOZE=5*60000;
 let model, ticker=null, chain=Promise.resolve();
 const serial=fn=>{const result=chain.then(fn);chain=result.catch(e=>console.warn('EyePal:',e.message));return result;};
 const send=async(id,msg)=>{let timeout;try{return await Promise.race([chrome.tabs.sendMessage(id,msg),new Promise(resolve=>{timeout=setTimeout(()=>resolve(null),1500);})]);}catch{return null;}finally{clearTimeout(timeout);}};
@@ -86,6 +86,7 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
    if(model.active)await checkActive();const tabs=await chrome.tabs.query({});await Promise.allSettled(tabs.map(tab=>send(tab.id,{type:'SETTINGS_CHANGED',settings:model.settings})));return status();}
   const a=model.active;if(content&&a&&a.mode==='float'&&sender.tab.id===a.tabId&&msg.id===a.id){
    if(msg.type==='BREAK_CANCEL'){await finish(false,msg.interrupted===true);return {ok:true};}
+   if(msg.type==='BREAK_SNOOZE'){if(a.manual)return {ok:false};await finish();if(model.settings.running)await schedule(SNOOZE);return {ok:true};}
    if(msg.type==='BREAK_SKIP'){if(Date.now()<a.introUntil){a.introUntil=Date.now();a.endAt=a.introUntil+a.settings.breakSeconds*1000;await persist();await chrome.alarms.create(END,{when:a.endAt+15000});}return {ok:true,active:a};}
    if(msg.type==='BREAK_COMPLETE'&&Date.now()>=a.endAt){if(Date.now()>a.endAt+15000){await finish();return {ok:false};}const c=await context(a.manual===true);if(c.reason||c.tab?.id!==a.tabId){await finish(false,true);return {ok:false};}await finish(true);return {ok:true};}
   }

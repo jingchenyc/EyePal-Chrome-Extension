@@ -1,7 +1,8 @@
 {
-  "name": "EyePal — Take a break",
-  "description": "Gentle reminders to rest your eyes. Optional animations, quiet controls, and local-only break history.",
-  "version": "0.4.0",
+  "name": "__MSG_ext_name__",
+  "description": "__MSG_ext_description__",
+  "version": "0.5.0",
+  "default_locale": "en",
   "manifest_version": 3,
   "action": {
     "default_popup": "ui/popup/index.html",
@@ -53,7 +54,7 @@
       "suggested_key": {
         "default": "Alt+Shift+F"
       },
-      "description": "開關濾鏡"
+      "description": "__MSG_cmd_toggle_filter__"
     }
   },
   "minimum_chrome_version": "123"
